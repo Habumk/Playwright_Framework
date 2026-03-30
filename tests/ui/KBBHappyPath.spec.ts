@@ -34,7 +34,7 @@ test.describe('Instant Cash Offer - Happy Path', () => {
             });
 
             await test.step('Step 3: Complete Vehicle Details', async () => {
-                await vehicleDetailsPage.completeVehicleDetailsHappyCaseVIN(data.vehicleDetailsData.color);
+                await vehicleDetailsPage.completeVehicleDetails(data.vehicleDetailsData);
             });
 
             await test.step('Step 4: Upload Vehicle Images', async () => {

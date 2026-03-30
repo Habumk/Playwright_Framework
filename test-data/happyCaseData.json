@@ -10,7 +10,9 @@
       "mileage": "100000"
     },
     "vehicleDetailsData": {
-      "color": "Black"
+      "color": "Black",
+      "keysQuestion": true,
+      "modificationsQuestion": false
     },
     "imageUploadData": {
       "vehicleImages": {
@@ -48,7 +50,9 @@
       "mileage": "120000"
     },
     "vehicleDetailsData": {
-      "color": "White"
+      "color": "White",
+      "keysQuestion": true,
+      "modificationsQuestion": true
     },
     "imageUploadData": {
       "vehicleImages": {
