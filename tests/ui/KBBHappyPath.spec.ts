@@ -44,7 +44,7 @@ test.describe('Instant Cash Offer - Happy Path', () => {
             });
 
             await test.step('Step 5: Assess Vehicle Condition', async () => {
-                await vehicleConditionPage.completeHoodCondition(
+                await vehicleConditionPage.completeHoodHotspot(
                     data.vehicleConditionData.hoodDamage.options,
                     data.vehicleConditionData.hoodDamage.dings
                 );

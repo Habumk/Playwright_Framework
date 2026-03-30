@@ -49,16 +49,16 @@ export class VehicleConditionPage extends BasePage {
 
   // ============ PAGE METHODS ============
 
-  async completeHoodCondition(options: HoodDamageOption[], quantity: number) {
+  async completeHoodHotspot(options: HoodDamageOption[], quantity: number) {
     await this.waitForNetworkIdle();
     await this.clickHotspot('hood');
     await this.fill(this.hoodDingsInput, quantity.toString());
-    await this.selectHoodDamageOptions(options);
+    await this.checkHoodDamageCheckboxes(options);
     await this.click(this.doneButton);
     await this.click(this.nextButton);
   }
 
-  private async selectHoodDamageOptions(options: HoodDamageOption[]) {
+  private async checkHoodDamageCheckboxes(options: HoodDamageOption[]) {
     for (const option of options) {
       const checkbox = this.hoodDamageCheckboxes[option];
       if (!checkbox) {
