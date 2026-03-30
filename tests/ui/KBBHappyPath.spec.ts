@@ -33,14 +33,7 @@ test.describe('Instant Cash Offer - Happy Path', () => {
             });
 
             await test.step('Step 4: Upload Vehicle Images', async () => {
-                await imageUploadPage.uploadMultipleImages([
-                    { zone: 'front', filePath: data.imageUploadData.vehicleImages.frontImagePath },
-                    { zone: 'rear', filePath: data.imageUploadData.vehicleImages.rearImagePath },
-                    { zone: 'driverSide', filePath: data.imageUploadData.vehicleImages.driverSideImagePath },
-                    { zone: 'passengerSide', filePath: data.imageUploadData.vehicleImages.passengerSideImagePath },
-                    { zone: 'dashboard', filePath: data.imageUploadData.vehicleImages.dashboardImagePath },
-                    { zone: 'seating', filePath: data.imageUploadData.vehicleImages.seatingImagePath },
-                ]);
+                await imageUploadPage.uploadMultipleImages(data.imageUploadData.vehicleImages);
             });
 
             await test.step('Step 5: Assess Vehicle Condition', async () => {
