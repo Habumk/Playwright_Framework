@@ -1,7 +1,7 @@
 [
   {
+    "url": "/instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/",
     "landingPageData": {
-      "url": "/instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/",
       "entryType": "vin",
       "vinInput": {
         "vin": "5UXZV4C51D0E10627"
@@ -26,7 +26,11 @@
     },
     "vehicleConditionData": {
       "hoodDamage": {
-        "options": ["minorScratches", "majorScratches", "minorDent"],
+        "options": [
+          "minorScratches",
+          "majorScratches",
+          "minorDent"
+        ],
         "dings": 2
       }
     },
@@ -39,8 +43,8 @@
     }
   },
   {
+    "url": "/instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/",
     "landingPageData": {
-      "url": "/instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/",
       "entryType": "licensePlate",
       "vinInput": null,
       "licensePlateInput": {
@@ -66,7 +70,11 @@
     },
     "vehicleConditionData": {
       "hoodDamage": {
-        "options": ["minorScratches", "majorScratches", "minorDent"],
+        "options": [
+          "minorScratches",
+          "majorScratches",
+          "minorDent"
+        ],
         "dings": 1
       }
     },
