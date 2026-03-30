@@ -4,7 +4,7 @@ import { Locator, Page } from '@playwright/test';
 // ============ TYPES ============
 type DynamicEntryTabs = 'vin' | 'licensePlate';
 type BasicInfoField = 'vin' | 'licensePlate' | 'mileage' | 'state';
-type submitButton = 'startMyOffer' | 'next';
+type submitButton = 'startMyOffer' | 'next' | 'continue';
 
 /**
  * LandingPage - Page Object for the Assigned Landing Page + Mileage Entry
@@ -16,7 +16,6 @@ export class LandingPage extends BasePage {
   private readonly dynamicEntryTabLocators: Record<DynamicEntryTabs, Locator>;
   private readonly basicInfoLocators: Record<BasicInfoField, Locator>;
   private readonly submitButtons: Record<submitButton, Locator>;
-  private readonly continueButton: Locator;
 
   constructor(page: Page) {
     super(page);
@@ -35,10 +34,9 @@ export class LandingPage extends BasePage {
 
     this.submitButtons = {
       startMyOffer: page.getByRole('button', { name: /Start My Offer/i }).first(),
-      next: page.getByRole('button', { name: /Next/i })
+      next: page.getByRole('button', { name: /Next/i }),
+      continue: page.getByRole('button', { name: /Continue/i })
     }
-
-    this.continueButton = page.getByRole('button', { name: /Continue/i });
   }
 
   // ============ PAGE METHODS ============
@@ -52,7 +50,7 @@ export class LandingPage extends BasePage {
    * Handles both VIN and License Plate flows depending on data provided
    */
   async completeLandingEntry(data: {
-    entryType: 'vin' | 'licensePlate';
+    entryType: DynamicEntryTabs;
     vinInput?: { vin: string };
     licensePlateInput?: { licensePlate: string; state: string };
     mileage: string;
@@ -83,9 +81,9 @@ export class LandingPage extends BasePage {
     await this.fill(this.basicInfoLocators.mileage, data.mileage);
     await this.click(this.submitButtons.next);
 
-    // Step 3: Check if Continue button appears (invalid mileage scenario)
-    if (await this.isVisibleForFlow(this.continueButton)) {
-      await this.click(this.continueButton);
+    // Step 3: Check if Continue button appears (unexpected mileage scenario)
+    if (await this.isVisibleForFlow(this.submitButtons.continue)) {
+      await this.click(this.submitButtons.continue);
     }
   }
 
