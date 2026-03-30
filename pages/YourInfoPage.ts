@@ -32,13 +32,15 @@ export class YourInfoPage extends BasePage {
 
     // ============ PAGE METHODS ============
 
-    async completeYourInfoHappyCase(firstName: string, lastName: string, email: string, phone: string, zipCode: string) {
+    async completeYourInfoHappyCase(userInfoData: {
+        firstName: string, lastName: string, email: string, phone: string, zipCode: string
+    }) {
         await this.fillUserInfo([
-            { field: 'firstName', value: firstName },
-            { field: 'lastName', value: lastName },
-            { field: 'email', value: email },
-            { field: 'phone', value: phone },
-            { field: 'zipCode', value: zipCode }
+            { field: 'firstName', value: userInfoData.firstName },
+            { field: 'lastName', value: userInfoData.lastName },
+            { field: 'email', value: userInfoData.email },
+            { field: 'phone', value: userInfoData.phone },
+            { field: 'zipCode', value: userInfoData.zipCode }
         ]);
         await this.acceptTerms();
         await this.submitOffer();

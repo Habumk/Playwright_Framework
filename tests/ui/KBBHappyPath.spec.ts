@@ -24,7 +24,6 @@ test.describe('Instant Cash Offer - Happy Path', () => {
             });
 
             await test.step('Step 2: Complete Entry Form - Data-driven flow', async () => {
-                // Data determines the flow (VIN or License Plate) - no if-else needed
                 await landingPage.completeLandingEntry(data.landingPageData);
             });
 
@@ -37,19 +36,11 @@ test.describe('Instant Cash Offer - Happy Path', () => {
             });
 
             await test.step('Step 5: Assess Vehicle Condition', async () => {
-                await vehicleConditionPage.completeHoodHotspot(
-                    data.vehicleConditionData.hoodDamage
-                );
+                await vehicleConditionPage.completeHoodHotspot(data.vehicleConditionData.hoodDamage);
             });
 
             await test.step('Step 6: Enter Your Info', async () => {
-                await yourInfoPage.completeYourInfoHappyCase(
-                    data.userInfoData.firstName,
-                    data.userInfoData.lastName,
-                    data.userInfoData.email,
-                    data.userInfoData.phone,
-                    data.userInfoData.zipCode
-                );
+                await yourInfoPage.completeYourInfoHappyCase(data.userInfoData);
             });
 
             await test.step('Step 7: Verify Offer Certificate', async () => {
