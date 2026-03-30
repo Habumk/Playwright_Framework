@@ -1,0 +1,77 @@
+[
+  {
+    "landingPageData": {
+      "url": "/instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/",
+      "entryType": "vin",
+      "vinInput": {
+        "vin": "5UXZV4C51D0E10627"
+      },
+      "licensePlateInput": null,
+      "mileage": "100000"
+    },
+    "vehicleDetailsData": {
+      "color": "Black"
+    },
+    "imageUploadData": {
+      "vehicleImages": {
+        "frontImagePath": "./test-data/images/Valid Front Image.png",
+        "rearImagePath": "./test-data/images/Valid Rear Image.jpg",
+        "driverSideImagePath": "./test-data/images/Valid Driver's Side Image.jpg",
+        "passengerSideImagePath": "./test-data/images/Valid Passenger's Side Image.jpg",
+        "dashboardImagePath": "./test-data/images/Valid Dashboard Image.jpg",
+        "seatingImagePath": "./test-data/images/Valid Seating Image.jpg"
+      }
+    },
+    "vehicleConditionData": {
+      "hoodDamage": {
+        "options": ["minorScratches", "majorScratches", "minorDent"],
+        "dings": 2
+      }
+    },
+    "userInfoData": {
+      "firstName": "tuan",
+      "lastName": "doan",
+      "email": "tuan.doan1@coxautoinc.com",
+      "phone": "4042349238",
+      "zipCode": "99789"
+    }
+  },
+  {
+    "landingPageData": {
+      "url": "/instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/",
+      "entryType": "licensePlate",
+      "vinInput": null,
+      "licensePlateInput": {
+        "licensePlate": "HERS",
+        "state": "CA"
+      },
+      "mileage": "120000"
+    },
+    "vehicleDetailsData": {
+      "color": "White"
+    },
+    "imageUploadData": {
+      "vehicleImages": {
+        "frontImagePath": "./test-data/images/Valid Front Image.png",
+        "rearImagePath": "./test-data/images/Valid Rear Image.jpg",
+        "driverSideImagePath": "./test-data/images/Valid Driver's Side Image.jpg",
+        "passengerSideImagePath": "./test-data/images/Valid Passenger's Side Image.jpg",
+        "dashboardImagePath": "./test-data/images/Valid Dashboard Image.jpg",
+        "seatingImagePath": "./test-data/images/Valid Seating Image.jpg"
+      }
+    },
+    "vehicleConditionData": {
+      "hoodDamage": {
+        "options": ["minorScratches", "majorScratches", "minorDent"],
+        "dings": 1
+      }
+    },
+    "userInfoData": {
+      "firstName": "tuan",
+      "lastName": "doan",
+      "email": "tuan.doan2@coxautoinc.com",
+      "phone": "4042349239",
+      "zipCode": "99789"
+    }
+  }
+]
