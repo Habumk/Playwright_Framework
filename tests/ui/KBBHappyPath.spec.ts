@@ -20,17 +20,12 @@ test.describe('Instant Cash Offer - Happy Path', () => {
         test(`Get instant cash offer with ${entryType.toUpperCase()}: ${entryValue}`, async ({ landingPage, vehicleDetailsPage, imageUploadPage, vehicleConditionPage, yourInfoPage, offerCertificatePage }) => {
 
             await test.step('Step 1: Navigate to Landing Page', async () => {
-                await landingPage.navigateToLandingPage(data.landingPageData.url);
+                await landingPage.navigateToLandingPage(data.url);
             });
 
             await test.step('Step 2: Complete Entry Form - Data-driven flow', async () => {
                 // Data determines the flow (VIN or License Plate) - no if-else needed
-                await landingPage.completeLandingEntry({
-                    entryType: data.landingPageData.entryType,
-                    vinInput: data.landingPageData.vinInput,
-                    licensePlateInput: data.landingPageData.licensePlateInput,
-                    mileage: data.landingPageData.mileage
-                });
+                await landingPage.completeLandingEntry(data.landingPageData);
             });
 
             await test.step('Step 3: Complete Vehicle Details', async () => {
