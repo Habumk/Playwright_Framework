@@ -49,11 +49,14 @@ export class VehicleConditionPage extends BasePage {
 
   // ============ PAGE METHODS ============
 
-  async completeHoodHotspot(options: HoodDamageOption[], quantity: number) {
+  async completeHoodHotspot(data: {
+    options: HoodDamageOption[],
+    dings: number
+  }) {
     await this.waitForNetworkIdle();
     await this.clickHotspot('hood');
-    await this.fill(this.hoodDingsInput, quantity.toString());
-    await this.checkHoodDamageCheckboxes(options);
+    await this.fill(this.hoodDingsInput, data.dings.toString());
+    await this.checkHoodDamageCheckboxes(data.options);
     await this.click(this.doneButton);
     await this.click(this.nextButton);
   }
@@ -68,7 +71,7 @@ export class VehicleConditionPage extends BasePage {
     }
   }
 
-  private async clickHotspot(hotspots: FrontHotspots){
+  private async clickHotspot(hotspots: FrontHotspots) {
     switch (hotspots) {
       case 'hood':
         await this.click(this.frontHotspots.hood);
