@@ -35,10 +35,10 @@ type WhyEnterMyVIN = 'heading' | 'subheading' | 'image';
 type LegalDisclaimerSection = 'heading' | 'termsLink';
 
 // STEP BY STEP SECTION
-type StepByStepSection = 'Heading' | 'Subheading' | 'Step1Image' | 'Step1Title' | 'Step1Description' | 'Step2Image' | 'Step2Title' | 'Step2Description' | 'Step3Image' | 'Step3Title' | 'Step3Description'  | 'startMyOfferButton';
+type StepByStepSection = 'Heading' | 'Subheading' | 'Step1Image' | 'Step1Title' | 'Step1Description' | 'Step2Image' | 'Step2Title' | 'Step2Description' | 'Step3Image' | 'Step3Title' | 'Step3Description' | 'startMyOfferButton';
 
 // FAQ SECTION
-type FAQSection = 'heading'|'myInstantCashOffer' | 'myCar' | 'droppingOff' | 'contactUs' | 'startMyOfferButton';
+type FAQSection = 'heading' | 'myInstantCashOffer' | 'myCar' | 'droppingOff' | 'contactUs' | 'startMyOfferButton';
 
 // ===== TEXT/HEADING TYPES =====
 type FooterSection = 'globalFooter' | 'heading' | 'workingHours' | 'phoneNumber' | 'emailAddress' | 'faqLink' | 'disclaimer' | 'termsLink';
@@ -297,4 +297,35 @@ export class LandingPage extends BasePage {
   }
 
   // ============ UI VERIFICATION METHODS ============
+  async assertSection(
+    sectionData: any,
+    locatorMap: Record<string, Locator>
+  ) {
+    for (const key in sectionData) {
+      // skip metadata
+      if (key.startsWith('_')) continue;
+
+      const config = sectionData[key];
+      const locator = locatorMap[key as keyof typeof locatorMap];
+
+      if (!locator) {
+        console.warn(`!!! Locator not found for key: ${key}`);
+        continue;
+      }
+
+      // ===== CHECK VISIBLE =====
+      if (config.visible !== undefined) {
+        if (config.visible) {
+          await this.expectVisible(locator);
+        } else {
+          await this.expectHidden(locator);
+        }
+      }
+
+      // ===== CHECK TEXT =====
+      if (config.text) {
+        await this.expectContainText(locator, config.text);
+      }
+    }
+  }
 }
