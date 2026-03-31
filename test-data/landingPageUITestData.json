@@ -1,0 +1,416 @@
+{
+  "headerSection": {
+    "globalHeader": {
+      "elementType": "header",
+      "shouldBeVisible": true
+    },
+    "kbbLogo": {
+      "elementType": "image",
+      "shouldBeVisible": true,
+      "altText": "Kelley Blue Book"
+    },
+    "kbbLogoSecond": {
+      "elementType": "image",
+      "shouldBeVisible": true
+    }
+  },
+  "heroSection": {
+    "kbbSubLogo": {
+      "elementType": "div",
+      "shouldBeVisible": true
+    },
+    "heading": {
+      "elementType": "heading",
+      "shouldBeVisible": true,
+      "expectedText": "We'll Buy Your Car Hassle-Free."
+    },
+    "subheading": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "Find out how much your car is worth"
+    }
+  },
+  "dealerInfoSection": {
+    "dealerLabel": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "Proud Participating Dealer:"
+    },
+    "dealerName": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "ALASKA 2"
+    },
+    "dealerPhone": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "555-555-5785"
+    },
+    "mainImage": {
+      "elementType": "image",
+      "shouldBeVisible": true,
+      "altText": "dealer-check"
+    }
+  },
+  "dynamicEntryForm": {
+    "_metadata": {
+      "defaultFlow": "vin",
+      "vinValue": "5UXZV4C51D0E10627",
+      "mileageValue": "100000"
+    },
+    "vinTab": {
+      "elementType": "tab",
+      "shouldBeVisible": true,
+      "expectedText": "VIN"
+    },
+    "licensePlateTab": {
+      "elementType": "tab",
+      "shouldBeVisible": true
+    },
+    "makeModelTab": {
+      "elementType": "tab",
+      "shouldBeVisible": true,
+      "expectedText": "Make Model"
+    },
+    "vinInput": {
+      "elementType": "textInput",
+      "shouldBeVisible": true
+    },
+    "licensePlateInput": {
+      "elementType": "textInput",
+      "shouldBeVisible": false
+    },
+    "stateInput": {
+      "elementType": "dropdown",
+      "shouldBeVisible": false
+    },
+    "makeModelInput": {
+      "elementType": "textInput",
+      "shouldBeVisible": false
+    },
+    "mileageInput": {
+      "elementType": "textInput",
+      "shouldBeVisible": false
+    },
+    "startMyOfferButton": {
+      "elementType": "button",
+      "shouldBeVisible": true,
+      "expectedText": "Start My Offer"
+    },
+    "nextButton": {
+      "elementType": "button",
+      "shouldBeVisible": false,
+      "expectedText": "Next"
+    },
+    "continueButton": {
+      "elementType": "button",
+      "shouldBeVisible": false,
+      "expectedText": "Continue"
+    },
+    "whereIsMyVinButton": {
+      "elementType": "button",
+      "shouldBeVisible": true,
+      "expectedText": "Where Is My VIN?"
+    },
+    "haveExistingOfferLink": {
+      "elementType": "link",
+      "shouldBeVisible": true,
+      "expectedText": "Have an existing Offer"
+    },
+    "makeModelExample": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "Ex: 2019 Honda Accord EX-L Sedan 4D"
+    }
+  },
+  "whereIsVinModal": {
+    "_metadata": {
+      "triggerElement": "dynamicEntryForm.whereIsMyVinButton",
+      "closeElement": "whereIsVinModal.closeButton"
+    },
+    "heading": {
+      "elementType": "heading",
+      "shouldBeVisible": false,
+      "expectedText": "Where Is My VIN?"
+    },
+    "description": {
+      "elementType": "text",
+      "shouldBeVisible": false,
+      "expectedText": "The Vehicle Identification Number"
+    },
+    "image": {
+      "elementType": "image",
+      "shouldBeVisible": false
+    },
+    "closeButton": {
+      "elementType": "button",
+      "shouldBeVisible": false,
+      "expectedText": "Close"
+    }
+  },
+  "haveExistingOfferSection": {
+    "_metadata": {
+      "triggerElement": "dynamicEntryForm.haveExistingOfferLink",
+      "closeElement": "haveExistingOfferSection.startANewOfferButton"
+    },
+    "heading1": {
+      "elementType": "heading",
+      "shouldBeVisible": false,
+      "expectedText": "Quick check! Enter your email to access your Offer."
+    },
+    "heading2": {
+      "elementType": "heading",
+      "shouldBeVisible": false,
+      "expectedText": "A verification code was sent to your email."
+    },
+    "subheading1": {
+      "elementType": "text",
+      "shouldBeVisible": false,
+      "expectedText": "Enter your email address and we'll send you a code to access your offer."
+    },
+    "subheading2": {
+      "elementType": "text",
+      "shouldBeVisible": false,
+      "expectedText": "We've sent a code to"
+    },
+    "emailInput": {
+      "elementType": "textInput",
+      "shouldBeVisible": false
+    },
+    "verificationCodeInput": {
+      "elementType": "textInput",
+      "shouldBeVisible": false
+    },
+    "sendCodeButton": {
+      "elementType": "button",
+      "shouldBeVisible": false
+    },
+    "accessMyOfferButton": {
+      "elementType": "button",
+      "shouldBeVisible": false,
+      "expectedText": "Access My Offer"
+    },
+    "resendCodeButton": {
+      "elementType": "button",
+      "shouldBeVisible": false,
+      "expectedText": "Resend Code"
+    },
+    "didntReceiveEmailText": {
+      "elementType": "text",
+      "shouldBeVisible": false,
+      "expectedText": "Didn't receive the email?"
+    },
+    "startANewOfferButton": {
+      "elementType": "button",
+      "shouldBeVisible": false,
+      "expectedText": "Start a New Offer"
+    }
+  },
+  "whyEnterVinSection": {
+    "heading": {
+      "elementType": "heading",
+      "shouldBeVisible": true,
+      "expectedText": "Why Enter My VIN"
+    },
+    "subheading": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "Unlock your car's style, equipment and more"
+    },
+    "image": {
+      "elementType": "image",
+      "shouldBeVisible": true,
+      "altText": "why-vin"
+    }
+  },
+  "legalDisclaimerSection": {
+    "heading": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "*Not all vehicles are eligible"
+    },
+    "termsLink": {
+      "elementType": "link",
+      "shouldBeVisible": true,
+      "expectedText": "Program Terms and Conditions"
+    }
+  },
+  "stepByStepSection": {
+    "heading": {
+      "elementType": "heading",
+      "shouldBeVisible": true
+    },
+    "subheading": {
+      "elementType": "heading",
+      "shouldBeVisible": true
+    },
+    "step1Image": {
+      "elementType": "image",
+      "shouldBeVisible": true
+    },
+    "step1Title": {
+      "elementType": "text",
+      "shouldBeVisible": true
+    },
+    "step1Description": {
+      "elementType": "text",
+      "shouldBeVisible": true
+    },
+    "step2Image": {
+      "elementType": "image",
+      "shouldBeVisible": true
+    },
+    "step2Title": {
+      "elementType": "text",
+      "shouldBeVisible": true
+    },
+    "step2Description": {
+      "elementType": "text",
+      "shouldBeVisible": true
+    },
+    "step3Image": {
+      "elementType": "image",
+      "shouldBeVisible": true
+    },
+    "step3Title": {
+      "elementType": "text",
+      "shouldBeVisible": true
+    },
+    "step3Description": {
+      "elementType": "text",
+      "shouldBeVisible": true
+    },
+    "startMyOfferButton": {
+      "elementType": "button",
+      "shouldBeVisible": false
+    }
+  },
+  "faqSection": {
+    "heading": {
+      "elementType": "heading",
+      "shouldBeVisible": true
+    },
+    "myInstantCashOffer": {
+      "elementType": "accordion",
+      "shouldBeVisible": true
+    },
+    "myCar": {
+      "elementType": "accordion",
+      "shouldBeVisible": true
+    },
+    "droppingOff": {
+      "elementType": "accordion",
+      "shouldBeVisible": true
+    },
+    "contactUs": {
+      "elementType": "accordion",
+      "shouldBeVisible": true
+    },
+    "startMyOfferButton": {
+      "elementType": "button",
+      "shouldBeVisible": true,
+      "expectedText": "Start My Offer"
+    }
+  },
+  "footerSection": {
+    "globalFooter": {
+      "elementType": "footer",
+      "shouldBeVisible": true
+    },
+    "heading": {
+      "elementType": "heading",
+      "shouldBeVisible": true,
+      "expectedText": "How Can We Help"
+    },
+    "workingHours": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "Mon - Fri: 8 a.m. - 8 p.m. ET"
+    },
+    "phoneNumber": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "(855) 269-2886"
+    },
+    "emailAddress": {
+      "elementType": "text",
+      "shouldBeVisible": true,
+      "expectedText": "InstantCashOffer@KBB.com"
+    },
+    "faqLink": {
+      "elementType": "link",
+      "shouldBeVisible": true,
+      "expectedText": "Frequently Asked Questions"
+    },
+    "disclaimer": {
+      "elementType": "text",
+      "shouldBeVisible": false
+    },
+    "termsLink": {
+      "elementType": "link",
+      "shouldBeVisible": true,
+      "expectedText": "Program Terms and Conditions"
+    }
+  },
+  "dynamicInputPlaceholders": {
+    "vinPlaceholder": {
+      "elementType": "placeholder",
+      "shouldBeVisible": true,
+      "expectedText": "Enter the 17-digit VIN"
+    },
+    "licensePlatePlaceholder": {
+      "elementType": "placeholder",
+      "shouldBeVisible": false,
+      "expectedText": "Enter License Plate"
+    },
+    "statePlaceholder": {
+      "elementType": "placeholder",
+      "shouldBeVisible": false,
+      "expectedText": "State"
+    },
+    "makeModelPlaceholder": {
+      "elementType": "placeholder",
+      "shouldBeVisible": false,
+      "expectedText": "Enter Year Make and Model"
+    },
+    "mileagePlaceholder": {
+      "elementType": "placeholder",
+      "shouldBeVisible": false,
+      "expectedText": "Enter Mileage"
+    }
+  },
+  "haveExistingOfferInputPlaceholders": {
+    "emailPlaceholder": {
+      "elementType": "placeholder",
+      "shouldBeVisible": false,
+      "expectedText": "Email"
+    },
+    "verificationCodePlaceholder": {
+      "elementType": "placeholder",
+      "shouldBeVisible": false,
+      "expectedText": "Verification Code"
+    }
+  },
+  "errorMessages": {
+    "vinError": {
+      "elementType": "error",
+      "shouldBeVisible": false,
+      "expectedText": "A VIN must contain exactly 17 characters."
+    },
+    "licensePlateError": {
+      "elementType": "error",
+      "shouldBeVisible": false,
+      "expectedText": "Enter your License Plate and State."
+    },
+    "makeModelError": {
+      "elementType": "error",
+      "shouldBeVisible": false,
+      "expectedText": "Based on information provided, this vehicle is ineligible for an Offer."
+    },
+    "mileageError": {
+      "elementType": "error",
+      "shouldBeVisible": false,
+      "expectedText": "Please enter your mileage."
+    }
+  }
+}

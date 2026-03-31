@@ -31,6 +31,12 @@ export class BasePage {
         await this.page.waitForLoadState('networkidle');
     }
 
+    // Wait for page to fully load before performing assertions
+    async waitForPageLoadComplete() {
+        await this.page.waitForLoadState('domcontentloaded');
+        await this.page.waitForLoadState('networkidle');
+    }
+
     // Short timeout wait for flow/navigation transitions (tabs, dropdowns, etc.)
     async isVisibleForFlow(locator: Locator, timeout: number = 3000): Promise<boolean> {
         try {
@@ -142,12 +148,12 @@ export class BasePage {
     }
 
     // ============ ASSERTIONS ============
-    async expectVisible(locator: Locator) {
-        await this.waitForVisible(locator);
+    async expectVisible(locator: Locator, timeout: number = 15000) {
+        await expect(locator).toBeVisible({ timeout });
     }
 
-    async expectHidden(locator: Locator) {
-        await this.waitForHidden(locator);
+    async expectHidden(locator: Locator, timeout: number = 15000) {
+        await expect(locator).toBeHidden({ timeout });
     }
 
     async expectText(locator: Locator, text: string) {
