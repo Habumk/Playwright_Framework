@@ -1,6 +1,11 @@
 import { Page, Locator, expect } from '@playwright/test';
 import { logger } from '../utils/logger.util.js';
 
+type AssertOptions = {
+    soft?: boolean;
+    timeout?: number;
+};
+
 export class BasePage {
     protected page: Page;
 
@@ -8,7 +13,7 @@ export class BasePage {
         this.page = page;
     }
 
-    // ============ CORE WAIT (Separtate particular types) ============
+    // ============ CORE WAIT ============
     async waitForVisible(locator: Locator, timeout: number = 15000) {
         await locator.waitFor({ state: 'visible', timeout });
     }
@@ -26,18 +31,15 @@ export class BasePage {
     }
 
     // ============ PAGE STATE ============
-
     async waitForNetworkIdle() {
         await this.page.waitForLoadState('networkidle');
     }
 
-    // Wait for page to fully load before performing assertions
     async waitForPageLoadComplete() {
         await this.page.waitForLoadState('domcontentloaded');
         await this.page.waitForLoadState('networkidle');
     }
 
-    // Short timeout wait for flow/navigation transitions (tabs, dropdowns, etc.)
     async isVisibleForFlow(locator: Locator, timeout: number = 3000): Promise<boolean> {
         try {
             await locator.waitFor({ state: 'visible', timeout });
@@ -61,7 +63,6 @@ export class BasePage {
     }
 
     // ============ ELEMENT INTERACTIONS ============
-
     async click(locator: Locator) {
         logger.info(`Click element`);
         await this.waitForVisible(locator);
@@ -117,9 +118,7 @@ export class BasePage {
         await locator.setInputFiles(filePath);
     }
 
-    // ============ SPECIAL (ASYNC UI) ============
-
-    // Use for hotspot/canvas click or any element that may have async loading after click (e.g. Next button after file upload)
+    // ============ SPECIAL ============
     async clickWhenReady(locator: Locator) {
         logger.info(`Click when ready`);
         await this.waitForAttached(locator);
@@ -147,21 +146,49 @@ export class BasePage {
         return await locator.inputValue();
     }
 
-    // ============ ASSERTIONS ============
-    async expectVisible(locator: Locator, timeout: number = 15000) {
-        await expect(locator).toBeVisible({ timeout });
+    // ============ INTERNAL ASSERT HANDLER ============
+    private getExpect(options?: AssertOptions) {
+        return options?.soft ? expect.soft : expect;
     }
 
-    async expectHidden(locator: Locator, timeout: number = 15000) {
-        await expect(locator).toBeHidden({ timeout });
+    private logAssert(action: string, expected?: string) {
+        if (expected) {
+            logger.info(`[ASSERT] ${action} → expected: ${expected}`);
+        } else {
+            logger.info(`[ASSERT] ${action}`);
+        }
     }
 
-    async expectText(locator: Locator, text: string) {
-        await expect(locator).toHaveText(text);
+    // ============ ASSERTIONS (UPGRADED) ============
+
+    async expectVisible(locator: Locator, options?: AssertOptions) {
+        this.logAssert('Visible');
+        await this.getExpect(options)(locator).toBeVisible({ timeout: options?.timeout ?? 15000 });
     }
 
-    async expectContainText(locator: Locator, text: string) {
-        await expect(locator).toContainText(text);
+    async expectHidden(locator: Locator, options?: AssertOptions) {
+        this.logAssert('Hidden');
+        await this.getExpect(options)(locator).toBeHidden({ timeout: options?.timeout ?? 15000 });
+    }
+
+    async expectText(locator: Locator, text: string, options?: AssertOptions) {
+        this.logAssert('Text', text);
+        await this.getExpect(options)(locator).toHaveText(text);
+    }
+
+    async expectContainText(locator: Locator, text: string, options?: AssertOptions) {
+        this.logAssert('Contain Text', text);
+        await this.getExpect(options)(locator).toContainText(text);
+    }
+
+    async expectValue(locator: Locator, value: string, options?: AssertOptions) {
+        this.logAssert('Value', value);
+        await this.getExpect(options)(locator).toHaveValue(value);
+    }
+
+    async expectPlaceholder(locator: Locator, value: string, options?: AssertOptions) {
+        this.logAssert('Placeholder', value);
+        await this.getExpect(options)(locator).toHaveAttribute('placeholder', value);
     }
 
     async scrollIntoView(locator: Locator) {
