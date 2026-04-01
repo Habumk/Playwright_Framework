@@ -23,7 +23,7 @@ export class BasePage {
     }
 
     async waitForEnabled(locator: Locator) {
-        await expect(locator).toBeEnabled();
+        await expect(locator).toBeEnabled({timeout: 10000});
     }
 
     async waitForHidden(locator: Locator) {
@@ -87,8 +87,7 @@ export class BasePage {
     async type(locator: Locator, value: string) {
         logger.info(`Type element: ${value}`);
         await this.waitForVisible(locator);
-        await locator.fill('');
-        await locator.pressSequentially(value, { delay: 30 });
+        await locator.pressSequentially(value, { delay: 100 });
     }
 
     async hover(locator: Locator) {

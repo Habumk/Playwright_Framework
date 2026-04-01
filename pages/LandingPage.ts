@@ -30,7 +30,7 @@ type WhereIsVINFields = 'whereIsVINHeading' | 'whereIsVINDescription' | 'whereIs
 
 // Have Existing Offer flow
 type HaveExistingOfferFields = 'haveExistingOfferHeading1' | 'haveExistingOfferHeading2' | 'haveExistingOfferSubheading1' | 'haveExistingOfferSubheading2' | 'emailInput' | 'verificationCodeInput' | 'sendCodeButton' | 'accessMyOfferButton' | 'resendCodeButton' | 'startANewOfferButton' | 'didntReceiveEmailText';
-type HaveExistingOfferInputPlaceholder = 'emailInput' | 'verificationCodeInput';
+type HaveExistingOfferInputPlaceholder = 'emailInputPlaceholder' | 'verificationCodeInputPlaceholder';
 
 // Legal Disclaimer Section
 type LegalDisclaimerSection = 'legalDisclaimerHeading' | 'legalDisclaimerTermsLink';
@@ -131,11 +131,11 @@ export class LandingPage extends BasePage {
     };
 
     this.dynamicInputPlaceholderLocators = {
-      vinPlaceholder: page.getByText(/Enter the 17-digit VIN/i),
-      licensePlatePlaceholder: page.getByText(/Enter License Plate/i),
-      statePlaceholder: page.getByText(/State/i),
-      mileagePlaceholder: page.getByPlaceholder('Enter Mileage'),
-      makeModelPlaceholder: page.getByText(/Enter Year Make and Model/i)
+      vinPlaceholder: page.getByText(/^Enter the 17-digit VIN$/),
+      licensePlatePlaceholder: page.getByText(/^Enter License Plate$/),
+      statePlaceholder: page.getByText(/^State$/),
+      makeModelPlaceholder: page.getByText(/^Enter Year Make and Model$/),
+      mileagePlaceholder: page.getByText(/^Mileage$/)
     };
 
     this.submitButtons = {
@@ -185,8 +185,8 @@ export class LandingPage extends BasePage {
     };
 
     this.haveExistingOfferInputPlaceholders = {
-      emailInput: page.getByText(/^Email$/),
-      verificationCodeInput: page.getByText(/Verification Code/i)
+      emailInputPlaceholder: page.getByText(/^Email$/),
+      verificationCodeInputPlaceholder: page.getByText(/^Verification Code$/)
     };
 
     // ===== WHY ENTER MY VIN SECTION =====
@@ -323,11 +323,15 @@ export class LandingPage extends BasePage {
 
   async assertSection(sectionData: any) {
     const allLocators = this.getAllLocators();
-    const flow = sectionData._flow;
+    const flow1 = sectionData._flow1;
+    const flow2 = sectionData._flow2;
 
     // ===== HANDLE FLOW (TRIGGER) =====
-    if (flow?.trigger) {
-      await this.handleTrigger(flow, allLocators);
+    if (flow1?.trigger) {
+      await this.handleTrigger(flow1, allLocators);
+    }
+    if (flow2?.trigger) {
+      await this.handleTrigger(flow2, allLocators);
     }
     // ===== ASSERT =====
     for (const key in sectionData) {
@@ -339,6 +343,18 @@ export class LandingPage extends BasePage {
         console.warn(`!!! Locator not found for key: ${key}`);
         continue;
       }
+
+      // check error message
+      if (config.errorTrigger) {
+        const triggerKey = config.errorTrigger;
+        const triggerLocator = allLocators[triggerKey];
+        if (!triggerLocator) {
+          console.warn(`!!! Error trigger locator not found for key: ${triggerKey}`);
+          return;
+        }
+        await this.click(triggerLocator);
+      }
+
       // visible
       if (config.visible !== undefined) {
         if (config.visible) {
@@ -347,6 +363,7 @@ export class LandingPage extends BasePage {
           await this.expectHidden(locator);
         }
       }
+
       // text
       if (config.text) {
         await this.expectContainText(locator, config.text);
@@ -364,14 +381,33 @@ export class LandingPage extends BasePage {
     if (flow.trigger === 'startMyOffer') {
       // fill VIN BEFORE clicking Start My Offer if VIN data is provided in test data
       if (flow.vin) {
-        await this.fill(this.dynamicInputLocators.vinInput, flow.vin);
+        await this.type(this.dynamicInputLocators.vinInput, flow.vin);
       }
       await this.click(triggerLocator);
-      // wait mileage appear
-      await this.expectVisible(this.dynamicInputLocators.mileageInput);
+      return;
+    }
+
+    if (flow.trigger === 'sendCodeButton') {
+      // fill Email BEFORE clicking Send Code if email data is provided in test data
+      if (flow.email) {
+        await this.type(this.haveExistingOfferLocators.emailInput, flow.email);
+      }
+      await this.click(triggerLocator);
       return;
     }
     // Trigger the action
     await this.click(triggerLocator);
+  }
+
+  async assertDynamicEntrySection(sectionData: any) {
+    await this.assertSection(sectionData);
+  }
+
+  async assertMileageEntrySection(sectionData: any) {
+    await this.assertSection(sectionData);
+  }
+
+  async assertHaveExistingOfferSection(sectionData: any) {
+    await this.assertSection(sectionData);
   }
 }

@@ -24,6 +24,8 @@
     "makeModelTab": { "visible": true },
 
     "vinInput": { "visible": true },
+    "vinPlaceholder": { "visible": true, "text": "Enter the 17-digit VIN" },
+    "vinError": { "visible": true, "text": "A VIN must contain exactly 17 characters." , "errorTrigger": "startMyOffer"},
 
     "startMyOffer": { "visible": true },
     "whereIsMyVin": { "visible": true },
@@ -32,55 +34,75 @@
   },
 
   "dynamicEntry_licensePlateFlow": {
-    "_flow": {
+    "_flow1": {
       "trigger": "licensePlateTab"
     },
     "vinInput": { "visible": false },
     "licensePlateInput": { "visible": true },
-    "stateInput": { "visible": true }
+    "licensePlatePlaceholder": { "visible": true, "text": "Enter License Plate" },
+    "licensePlateError": { "visible": true, "text": "Enter your License Plate and State." , "errorTrigger": "startMyOffer"},
+    "stateInput": { "visible": true },
+    "statePlaceholder": { "visible": true, "text": "State" }
+
   },
 
   "dynamicEntry_makeModelFlow": {
-    "_flow": {
+    "_flow1": {
       "trigger": "makeModelTab"
     },
     "vinInput": { "visible": false },
     "makeModelInput": { "visible": true },
-    "makeModelExample": { "visible": true }
+    "makeModelPlaceholder": { "visible": true, "text": "Enter Year Make and Model" },
+    "makeModelExample": { "visible": true, "text": "Ex: 2019 Honda Accord EX-L Sedan 4D" }
   },
 
   "dynamicEntry_mileageFlow": {
-    "_flow": {
+    "_flow1": {
       "trigger": "startMyOffer",
       "vin":"5UXZV4C51D0E10627"
     },
     "mileageInput": { "visible": true },
+    "mileagePlaceholder": { "visible": true, "text": "Mileage" },
+    "mileageError": { "visible": true, "text": "Please enter your mileage." , "errorTrigger": "next"},
     "next": { "visible": true }
   },
 
   "whereIsVinModal": {
-    "_flow": {
+    "_flow1": {
       "trigger": "whereIsMyVin"
 
     },
 
-    "whereIsVIHeading": { "visible": true, "text": "Where's my VIN?" },
+    "whereIsVINHeading": { "visible": true, "text": "Where's my VIN?" },
     "whereIsVINDescription": { "visible": true },
     "whereIsVINImage": { "visible": true },
     "whereIsVINCloseButton": { "visible": true }
   },
 
   "haveExistingOfferSection": {
-    "_flow": {
-      "trigger": "haveExistingOffer",
-      "close": "startANewOfferButton",
-      "defaultVisible": false
+    "_flow1": {
+      "trigger": "haveExistingOffer"
     },
 
     "haveExistingOfferHeading1": { "visible": true },
     "haveExistingOfferSubheading1": { "visible": true },
     "emailInput": { "visible": true },
-    "sendCodeButton": { "visible": true }
+    "emailInputPlaceholder": { "visible": true, "text": "Email" },
+    "sendCodeButton": { "visible": true },
+    "startANewOfferButton": { "visible": true },
+
+    "_flow2": {
+      "trigger": "sendCodeButton",
+      "email": "vuhoangha@gmail.com"
+    },
+
+    "haveExistingOfferHeading2": { "visible": true },
+    "haveExistingOfferSubheading2": { "visible": true },
+    "verificationCodeInput": { "visible": true },
+    "verificationCodeInputPlaceholder": { "visible": true, "text": "Verification Code" },
+    "accessMyOfferButton": { "visible": true },
+    "resendCodeButton": { "visible": true },
+    "didntReceiveEmailText": { "visible": true }
   },
 
   "whyEnterVinSection": {
@@ -95,26 +117,26 @@
   },
 
   "stepByStepSection": {
-    "stepByStepHeading": { "visible": true },
-    "stepByStepSubheading": { "visible": true },
+    "stepByStepHeading": { "visible": true, "text": "Turn Your Vehicle Into Cash the Easy Way" },
+    "stepByStepSubheading": { "visible": true, "text": "Your no-obligation Offer is minutes away." },
 
     "step1Image": { "visible": true },
-    "step1Title": { "visible": true },
-    "step1Description": { "visible": true },
+    "step1Title": { "visible": true, "text": "We’ll Make You an Offer" },
+    "step1Description": { "visible": true, "text": "With your free, no-obligation Offer you’ll know exactly what you’ll get for your vehicle." },
 
     "step2Image": { "visible": true },
-    "step2Title": { "visible": true },
-    "step2Description": { "visible": true },
+    "step2Title": { "visible": true, "text": "Bring in Your Car and Offer" },
+    "step2Description": { "visible": true, "text": "They’ll verify the Offer using the same questions you answered at home." },
 
     "step3Image": { "visible": true },
-    "step3Title": { "visible": true },
-    "step3Description": { "visible": true },
+    "step3Title": { "visible": true, "text": "Decide to Get Paid or Trade" },
+    "step3Description": { "visible": true, "text": "If you’re looking for that next car or just need the cash, your Offer is the same either way." },
 
     "startMyOfferButton2": { "visible": true }
   },
 
   "faqSection": {
-    "faqHeading": { "visible": true },
+    "faqHeading": { "visible": true, "text": "Frequently Asked Questions" },
     "myInstantCashOffer": { "visible": true },
     "myCar": { "visible": true },
     "droppingOff": { "visible": true },
@@ -124,12 +146,12 @@
 
   "footerSection": {
     "globalFooter": { "visible": true },
-    "footerHeading": { "visible": true, "text": "How Can We Help" },
+    "footerHeading": { "visible": true, "text": "How Can We Help?" },
     "workingHours": { "visible": true },
-    "phoneNumber": { "visible": true },
-    "emailAddress": { "visible": true },
-    "faqLink": { "visible": true },
-    "footerDisclaimer": { "visible": true },
-    "footerTermsLink": { "visible": true }
+    "phoneNumber": { "visible": true, "text": "(855) 269-2886" },
+    "emailAddress": { "visible": true, "text": "InstantCashOffer@KBB.com"},
+    "faqLink": { "visible": true, "text": "Frequently Asked Questions" },
+    "footerDisclaimer": { "visible": true, "text": "*Not all vehicles are eligible for an Instant Cash Offer." },
+    "footerTermsLink": { "visible": true, "text": "Program Terms and Conditions" }
   }
 }
