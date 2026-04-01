@@ -16,7 +16,7 @@ test.describe('KBB Landing Page - UI Validation by Sections', () => {
             // Thêm metadata cho report
             label('feature', section);
             severity('critical');
-            owner('Ha');
+            owner('HaVH16');
 
             // Ghi step chi tiết
             await step(`Assert section: ${section}`, async () => {
