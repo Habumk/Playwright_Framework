@@ -7,7 +7,7 @@ import { Locator, Page } from '@playwright/test';
 type KbbHeader = 'globalHeader' | 'kbbLogo' | 'kbbLogoSecond';
 
 // HERO SECTION
-type HeroSection = 'kbbSubLogo' | 'heading' | 'subheading';
+type HeroSection = 'kbbSubLogo' | 'heroHeading' | 'heroSubheading';
 
 // DEALER INFO SECTION
 type DealerInfoSection = 'dealerLabel' | 'dealerName' | 'dealerPhone' | 'mainImage';
@@ -15,34 +15,34 @@ type DealerInfoSection = 'dealerLabel' | 'dealerName' | 'dealerPhone' | 'mainIma
 // DYNAMIC ENTRY FORM
 // Dynamic Default Section
 // Note: Will update creating type follow Section insteed later
-type DynamicEntryTabs = 'vin' | 'licensePlate' | 'makeModel';
-type WhyEnterMyVIN = 'heading' | 'subheading' | 'image';
+type DynamicEntryTabs = 'vinTab' | 'licensePlateTab' | 'makeModelTab';
+type WhyEnterMyVIN = 'whyEnterMyVINHeading' | 'whyEnterMyVINSubheading' | 'whyEnterMyVINImage';
 type DynamicEntrySecondaryButton = 'whereIsMyVin' | 'haveExistingOffer';
 
-type DynamicInputFields = 'vin' | 'licensePlate' | 'state' | 'makeModel' | 'mileage';
-type DynamicInputPlaceholders = 'vin' | 'licensePlate' | 'state' | 'makeModel' | 'mileage';
+type DynamicInputFields = 'vinInput' | 'licensePlateInput' | 'stateInput' | 'makeModelInput' | 'mileageInput';
+type DynamicInputPlaceholders = 'vinPlaceholder' | 'licensePlatePlaceholder' | 'statePlaceholder' | 'makeModelPlaceholder' | 'mileagePlaceholder';
 type SubmitButton = 'startMyOffer' | 'next' | 'continue' | 'changeVehicle';
-type DynamicEntryErrorField = 'vin' | 'licensePlate' | 'makeModel' | 'mileage'
+type DynamicEntryErrorField = 'vinError' | 'licensePlateError' | 'makeModelError' | 'mileageError';
 type MakeModelFlowText = 'makeModelExample';
 
 // Where is my VIN modal
-type WhereIsVINFields = 'heading' | 'description' | 'image' | 'closeButton';
+type WhereIsVINFields = 'whereIsVINHeading' | 'whereIsVINDescription' | 'whereIsVINImage' | 'whereIsVINCloseButton';
 
 // Have Existing Offer flow
-type HaveExistingOfferFields = 'heading1' | 'heading2' | 'subheading1' | 'subheading2' | 'emailInput' | 'verificationCodeInput' | 'sendCodeButton' | 'accessMyOfferButton' | 'resendCodeButton' | 'startANewOfferButton' | 'didntReceiveEmailText';
+type HaveExistingOfferFields = 'haveExistingOfferHeading1' | 'haveExistingOfferHeading2' | 'haveExistingOfferSubheading1' | 'haveExistingOfferSubheading2' | 'emailInput' | 'verificationCodeInput' | 'sendCodeButton' | 'accessMyOfferButton' | 'resendCodeButton' | 'startANewOfferButton' | 'didntReceiveEmailText';
 type HaveExistingOfferInputPlaceholder = 'emailInput' | 'verificationCodeInput';
 
 // Legal Disclaimer Section
-type LegalDisclaimerSection = 'heading' | 'termsLink';
+type LegalDisclaimerSection = 'legalDisclaimerHeading' | 'legalDisclaimerTermsLink';
 
 // STEP BY STEP SECTION
-type StepByStepSection = 'Heading' | 'Subheading' | 'Step1Image' | 'Step1Title' | 'Step1Description' | 'Step2Image' | 'Step2Title' | 'Step2Description' | 'Step3Image' | 'Step3Title' | 'Step3Description' | 'startMyOfferButton';
+type StepByStepSection = 'stepByStepHeading' | 'stepByStepSubheading' | 'step1Image' | 'step1Title' | 'step1Description' | 'step2Image' | 'step2Title' | 'step2Description' | 'step3Image' | 'step3Title' | 'step3Description' | 'startMyOfferButton2';
 
 // FAQ SECTION
-type FAQSection = 'heading' | 'myInstantCashOffer' | 'myCar' | 'droppingOff' | 'contactUs' | 'startMyOfferButton';
+type FAQSection = 'faqHeading' | 'myInstantCashOffer' | 'myCar' | 'droppingOff' | 'contactUs' | 'startMyOfferButton3';
 
 // ===== TEXT/HEADING TYPES =====
-type FooterSection = 'globalFooter' | 'heading' | 'workingHours' | 'phoneNumber' | 'emailAddress' | 'faqLink' | 'disclaimer' | 'termsLink';
+type FooterSection = 'globalFooter' | 'footerHeading' | 'workingHours' | 'phoneNumber' | 'emailAddress' | 'faqLink' | 'footerDisclaimer' | 'footerTermsLink';
 
 /**
  * LandingPage - Page Object for the Assigned Landing Page + Mileage Entry
@@ -103,8 +103,8 @@ export class LandingPage extends BasePage {
     // ===== HERO SECTION =====
     this.heroSectionLocators = {
       kbbSubLogo: page.locator("//div[@class='w-48 h-14 flex items-center landing-assigned-logo-background landing-assigned-logo-background--visibility']"),
-      heading: page.getByTestId("ci-heading"),
-      subheading: page.getByTestId("ci-sub-heading")
+      heroHeading: page.getByTestId("ci-heading"),
+      heroSubheading: page.getByTestId("ci-sub-heading")
     };
 
     // ===== DEALER INFO SECTION =====
@@ -117,25 +117,25 @@ export class LandingPage extends BasePage {
 
     // ===== DYNAMIC ENTRY FORM =====
     this.dynamicEntryTabLocators = {
-      vin: page.getByTestId('bi-tab-VIN'),
-      licensePlate: page.getByTestId('bi-tab-LicensePlate'),
-      makeModel: page.getByTestId('bi-tab-MakeModel')
+      vinTab: page.getByTestId('bi-tab-VIN'),
+      licensePlateTab: page.getByTestId('bi-tab-LicensePlate'),
+      makeModelTab: page.getByTestId('bi-tab-MakeModel')
     };
 
     this.dynamicInputLocators = {
-      vin: page.getByTestId('vin-entry'),
-      licensePlate: page.getByTestId('license-plate-entry'),
-      state: page.getByTestId('state-entry'),
-      mileage: page.getByTestId('mileage'),
-      makeModel: page.getByTestId('ymm-model')
+      vinInput: page.getByTestId('vin-entry'),
+      licensePlateInput: page.getByTestId('license-plate-entry'),
+      stateInput: page.getByTestId('state-entry'),
+      mileageInput: page.getByTestId('mileage'),
+      makeModelInput: page.getByTestId('ymm-model')
     };
 
     this.dynamicInputPlaceholderLocators = {
-      vin: page.getByText(/Enter the 17-digit VIN/i),
-      licensePlate: page.getByText(/Enter License Plate/i),
-      state: page.getByText(/State/i),
-      mileage: page.getByPlaceholder('Enter Mileage'),
-      makeModel: page.getByText(/Enter Year Make and Model/i)
+      vinPlaceholder: page.getByText(/Enter the 17-digit VIN/i),
+      licensePlatePlaceholder: page.getByText(/Enter License Plate/i),
+      statePlaceholder: page.getByText(/State/i),
+      mileagePlaceholder: page.getByPlaceholder('Enter Mileage'),
+      makeModelPlaceholder: page.getByText(/Enter Year Make and Model/i)
     };
 
     this.submitButtons = {
@@ -146,10 +146,10 @@ export class LandingPage extends BasePage {
     };
 
     this.dynamicEntryErrorMessages = {
-      vin: page.getByText(/A VIN must contain exactly 17 characters./i),
-      licensePlate: page.getByText(/Enter your License Plate and State./i),
-      makeModel: page.getByText(/Based on information provided, this vehicle is ineligible for an Offer./i),
-      mileage: page.getByText(/Please enter your mileage./i)
+      vinError: page.getByText(/A VIN must contain exactly 17 characters./i),
+      licensePlateError: page.getByText(/Enter your License Plate and State./i),
+      makeModelError: page.getByText(/Based on information provided, this vehicle is ineligible for an Offer./i),
+      mileageError: page.getByText(/Please enter your mileage./i)
     };
 
     this.dynamicEntrySecondaryButtons = {
@@ -163,18 +163,18 @@ export class LandingPage extends BasePage {
 
     // ===== WHERE IS MY VIN MODAL =====
     this.whereIsVinLocators = {
-      heading: page.getByTestId("wmv-modal-header"),
-      description: page.getByText(/The Vehicle Identification Number \(VIN\) always has exactly 17 characters/i),
-      image: page.locator("svg[viewBox='0 0 403.582 513.321']"),
-      closeButton: page.getByTestId('wmv-modal-close-button')
+      whereIsVINHeading: page.getByTestId("wmv-modal-header"),
+      whereIsVINDescription: page.getByText(/The Vehicle Identification Number \(VIN\) always has exactly 17 characters/i),
+      whereIsVINImage: page.locator("svg[viewBox='0 0 403.582 513.321']"),
+      whereIsVINCloseButton: page.getByTestId('wmv-modal-close-button')
     };
 
     // ===== HAVE EXISTING OFFER SECTION =====
     this.haveExistingOfferLocators = {
-      heading1: page.getByRole('heading', { name: /Quick check! Enter your email to access your Offer./i }),
-      heading2: page.getByRole('heading', { name: /A verification code was sent to your email./i }),
-      subheading1: page.getByText(/Enter your email address and we'll send you a code to access your offer./i),
-      subheading2: page.getByText(/We.ve sent a code to/i),
+      haveExistingOfferHeading1: page.getByRole('heading', { name: /Quick check! Enter your email to access your Offer./i }),
+      haveExistingOfferHeading2: page.getByRole('heading', { name: /A verification code was sent to your email./i }),
+      haveExistingOfferSubheading1: page.getByText(/Enter your email address and we'll send you a code to access your offer./i),
+      haveExistingOfferSubheading2: page.getByText(/We.ve sent a code to/i),
       emailInput: page.locator("#email"),
       verificationCodeInput: page.locator("#code"),
       sendCodeButton: page.getByRole('button', { name: /Send Code/i }),
@@ -191,53 +191,53 @@ export class LandingPage extends BasePage {
 
     // ===== WHY ENTER MY VIN SECTION =====
     this.whyEnterMyVinLocators = {
-      heading: page.getByText(/Why Enter My VIN/i),
-      subheading: page.getByText(/Unlock your car's style, equipment and more/i),
-      image: page.getByRole('img', { name: 'why-vin' })
+      whyEnterMyVINHeading: page.getByText(/Why Enter My VIN/i),
+      whyEnterMyVINSubheading: page.getByText(/Unlock your car's style, equipment and more/i),
+      whyEnterMyVINImage: page.getByRole('img', { name: 'why-vin' })
     };
 
     // ===== LEGAL DISCLAIMER SECTION =====
     this.legalDisclaimerSectionLocators = {
-      heading: page.getByText(/\*For limitations/i),
-      termsLink: page.getByRole('link', { name: /Program Terms and Conditions/i }).first()
+      legalDisclaimerHeading: page.getByText(/\*For limitations/i),
+      legalDisclaimerTermsLink: page.getByRole('link', { name: /Program Terms and Conditions/i }).first()
     };
 
     // ===== STEP BY STEP SECTION =====
     this.stepByStepLocators = {
-      Heading: page.getByRole('heading', { name: /Turn Your Vehicle Into Cash the Easy Way/i }),
-      Subheading: page.getByRole('heading', { name: /Your no-obligation Offer is minutes away/i }),
-      Step1Image: page.getByRole('img', { name: 'man-with-check' }),
-      Step1Title: page.getByText(/We’ll Make You an Offer/i),
-      Step1Description: page.getByText(/With your free, no-obligation Offer/i),
-      Step2Image: page.getByRole('img', { name: 'car-at-dealer' }),
-      Step2Title: page.getByText(/Bring in Your Car and Offer/i),
-      Step2Description: page.getByText(/They’ll verify the Offer/i),
-      Step3Image: page.getByRole('img', { name: 'car-and-money' }),
-      Step3Title: page.getByText(/Decide to Get Paid or Trade/i),
-      Step3Description: page.getByText(/If you’re looking for that next car/i),
-      startMyOfferButton: page.getByTestId('bi-btn-step-by-step-start-my-offer')
+      stepByStepHeading: page.getByRole('heading', { name: /Turn Your Vehicle Into Cash the Easy Way/i }),
+      stepByStepSubheading: page.getByRole('heading', { name: /Your no-obligation Offer is minutes away/i }),
+      step1Image: page.getByRole('img', { name: 'man-with-check' }),
+      step1Title: page.getByText(/We’ll Make You an Offer/i),
+      step1Description: page.getByText(/With your free, no-obligation Offer/i),
+      step2Image: page.getByRole('img', { name: 'car-at-dealer' }),
+      step2Title: page.getByText(/Bring in Your Car and Offer/i),
+      step2Description: page.getByText(/They’ll verify the Offer/i),
+      step3Image: page.getByRole('img', { name: 'car-and-money' }),
+      step3Title: page.getByText(/Decide to Get Paid or Trade/i),
+      step3Description: page.getByText(/If you’re looking for that next car/i),
+      startMyOfferButton2: page.getByTestId('bi-btn-step-by-step-start-my-offer')
     };
 
     // ===== FAQ SECTION =====
     this.faqSectionLocators = {
-      heading: page.getByRole('heading', { name: /Frequently Asked Questions/i }),
+      faqHeading: page.getByRole('heading', { name: /Frequently Asked Questions/i }),
       myInstantCashOffer: page.locator('div').filter({ hasText: /^My Instant Cash Offer$/ }).first(),
       myCar: page.locator('div').filter({ hasText: /^My Car$/ }).first(),
       droppingOff: page.locator('div').filter({ hasText: /^Dropping Off My Car$/ }).first(),
       contactUs: page.locator('div').filter({ hasText: /^Contact Us$/ }).first(),
-      startMyOfferButton: page.getByTestId('bi-btn-faq-start-my-offer')
+      startMyOfferButton3: page.getByTestId('bi-btn-faq-start-my-offer')
     };
 
     // ===== FOOTER SECTION =====
     this.footerSectionLocators = {
       globalFooter: page.locator('//div[@class="relative shadow-infinite shadow-clrs-off-white"]'),
-      heading: page.getByRole('heading', { name: /How Can We Help/i }),
+      footerHeading: page.getByRole('heading', { name: /How Can We Help/i }),
       workingHours: page.getByText('Mon - Fri: 8 a.m. - 8 p.m. ET'),
       phoneNumber: page.locator('div').filter({ hasText: /^\(855\) 269-2886$/ }),
       emailAddress: page.locator('div').filter({ hasText: /^InstantCashOffer@KBB\.com$/ }),
       faqLink: page.getByRole('link', { name: /Frequently Asked Questions/i }),
-      disclaimer: page.getByTestId("ci-legal-text").getByText(/\*Not all vehicles are eligible for an Instant Cash Offer/i),
-      termsLink: page.getByRole('link', { name: /Program Terms and Conditions/i }).nth(1)
+      footerDisclaimer: page.getByTestId("ci-legal-text").getByText(/\*Not all vehicles are eligible for an Instant Cash Offer/i),
+      footerTermsLink: page.getByRole('link', { name: /Program Terms and Conditions/i }).nth(1)
     };
   }
 
@@ -259,28 +259,28 @@ export class LandingPage extends BasePage {
   }) {
     // Step 1: Select entry type tab and fill corresponding field
     switch (data.entryType) {
-      case 'vin':
+      case 'vinTab':
         if (!data.vinInput?.vin) {
           throw new Error('entryType=vin but vinInput.vin is missing');
         }
-        await this.selectDynamicEntryTab('vin');
-        await this.fill(this.dynamicInputLocators.vin, data.vinInput.vin);
+        await this.selectDynamicEntryTab('vinTab');
+        await this.fill(this.dynamicInputLocators.vinInput, data.vinInput.vin);
         await this.click(this.submitButtons.startMyOffer);
         break;
 
-      case 'licensePlate':
+      case 'licensePlateTab':
         if (!data.licensePlateInput?.licensePlate || !data.licensePlateInput?.state) {
           throw new Error('entryType=licensePlate but licensePlateInput.licensePlate or state is missing');
         }
-        await this.selectDynamicEntryTab('licensePlate');
-        await this.fill(this.dynamicInputLocators.licensePlate, data.licensePlateInput.licensePlate);
-        await this.selectDropdownOption(this.dynamicInputLocators.state, data.licensePlateInput.state);
+        await this.selectDynamicEntryTab('licensePlateTab');
+        await this.fill(this.dynamicInputLocators.licensePlateInput, data.licensePlateInput.licensePlate);
+        await this.selectDropdownOption(this.dynamicInputLocators.stateInput, data.licensePlateInput.state);
         await this.click(this.submitButtons.startMyOffer);
         break;
     }
 
     // Step 2: Fill mileage
-    await this.fill(this.dynamicInputLocators.mileage, data.mileage);
+    await this.fill(this.dynamicInputLocators.mileageInput, data.mileage);
     await this.click(this.submitButtons.next);
 
     // Step 3: Check if Continue button appears (unexpected mileage scenario)
@@ -320,11 +320,8 @@ export class LandingPage extends BasePage {
       ...this.footerSectionLocators
     };
   }
-  
-  private async assertSection(
-    sectionData: any,
-    locatorMap: Record<string, Locator>
-  ) {
+
+  async assertSection(sectionData: any) {
     const allLocators = this.getAllLocators();
     const flow = sectionData._flow;
 
@@ -332,19 +329,16 @@ export class LandingPage extends BasePage {
     if (flow?.trigger) {
       await this.handleTrigger(flow, allLocators);
     }
-
     // ===== ASSERT =====
     for (const key in sectionData) {
       if (key.startsWith('_')) continue;
-
       const config = sectionData[key];
-      const locator = locatorMap[key];
+      const locator = allLocators[key];
 
       if (!locator) {
         console.warn(`!!! Locator not found for key: ${key}`);
         continue;
       }
-
       // visible
       if (config.visible !== undefined) {
         if (config.visible) {
@@ -353,17 +347,11 @@ export class LandingPage extends BasePage {
           await this.expectHidden(locator);
         }
       }
-
       // text
       if (config.text) {
         await this.expectContainText(locator, config.text);
       }
     }
-
-    // ===== HANDLE FLOW (CLOSE) =====
-    // if (flow?.close) {
-    //   await this.handleClose(flow, allLocators);
-    // }
   }
 
   private async handleTrigger(flow: any, allLocators: Record<string, Locator>) {
@@ -372,141 +360,18 @@ export class LandingPage extends BasePage {
     if (!triggerLocator) {
       throw new Error(`Trigger locator not found: ${flow.trigger}`);
     }
-
     // ===== SPECIAL CASE: START OFFER FLOW =====
     if (flow.trigger === 'startMyOffer') {
-      // fill VIN trước
+      // fill VIN BEFORE clicking Start My Offer if VIN data is provided in test data
       if (flow.vin) {
-        await this.fill(this.dynamicInputLocators.vin, flow.vin);
+        await this.fill(this.dynamicInputLocators.vinInput, flow.vin);
       }
-
       await this.click(triggerLocator);
-
       // wait mileage appear
-      await this.expectVisible(this.dynamicInputLocators.mileage);
+      await this.expectVisible(this.dynamicInputLocators.mileageInput);
       return;
     }
-
-    // ===== TAB SWITCH =====
-    if (['vin', 'licensePlate', 'makeModel'].includes(flow.trigger)) {
-      await this.click(triggerLocator);
-      await this.page.waitForTimeout(300); // nhẹ thôi, tránh flaky
-      return;
-    }
-
-    // ===== DEFAULT =====
+    // Trigger the action
     await this.click(triggerLocator);
-  }
-
-  // private async handleClose(flow: any, allLocators: Record<string, Locator>) {
-  //   const closeLocator = allLocators[flow.close];
-
-  //   if (!closeLocator) {
-  //     throw new Error(`Close locator not found: ${flow.close}`);
-  //   }
-
-  //   await this.click(closeLocator);
-
-  //   // ===== RESET STATE =====
-  //   if (flow.close === 'vin') {
-  //     await this.expectVisible(this.dynamicInputLocators.vin);
-  //   }
-
-  //   if (flow.defaultVisible === false) {
-  //     await this.page.waitForTimeout(300);
-  //   }
-  // }
-
-  async assertHeader(data: any) {
-    await this.assertSection(data, this.headerLocators);
-  }
-
-  async assertHero(data: any) {
-    await this.assertSection(data, this.heroSectionLocators);
-  }
-
-  async assertDealerInfo(data: any) {
-    await this.assertSection(data, this.dealerInfoSectionLocators);
-  }
-
-  async assertDynamicEntryDefault(data: any) {
-    await this.assertSection(data, {
-      ...this.dynamicEntryTabLocators,
-      vinInput: this.dynamicInputLocators.vin,
-      startMyOffer: this.submitButtons.startMyOffer,
-      whereIsMyVin: this.dynamicEntrySecondaryButtons.whereIsMyVin,
-      haveExistingOffer: this.dynamicEntrySecondaryButtons.haveExistingOffer,
-    });
-  }
-
-  async assertLicensePlateFlow(data: any) {
-    await this.click(this.dynamicEntryTabLocators.licensePlate);
-
-    await this.assertSection(data, {
-      vinInput: this.dynamicInputLocators.vin,
-      licensePlateInput: this.dynamicInputLocators.licensePlate,
-      state: this.dynamicInputLocators.state
-    });
-
-    // reset về vin
-    await this.click(this.dynamicEntryTabLocators.vin);
-  }
-
-  async assertMakeModelFlow(data: any) {
-    await this.click(this.dynamicEntryTabLocators.makeModel);
-
-    await this.assertSection(data, {
-      vinInput: this.dynamicInputLocators.vin,
-      makeModel: this.dynamicInputLocators.makeModel,
-      makeModelExample: this.makeModelFlowTexts.makeModelExample
-    });
-
-    await this.click(this.dynamicEntryTabLocators.vin);
-  }
-
-  async assertMileageFlow(data: any, flowData: any) {
-    // ===== fill VIN trước =====
-    await this.fill(this.dynamicInputLocators.vin, flowData.vin);
-
-    await this.click(this.submitButtons.startMyOffer);
-
-    // ===== assert mileage screen =====
-    await this.assertSection(data, {
-      mileage: this.dynamicInputLocators.mileage,
-      next: this.submitButtons.next
-    });
-
-    // reset state nếu có
-  }
-
-  async assertWhereIsMyVinModal(data: any) {
-    await this.assertSection(data, this.whereIsVinLocators);
-  }
-
-  async assertHaveExistingOffer(data: any) {
-    await this.assertSection(data, {
-      ...this.haveExistingOfferLocators,
-      ...this.haveExistingOfferInputPlaceholders
-    });
-  }
-
-  async assertWhyEnterMyVin(data: any) {
-    await this.assertSection(data, this.whyEnterMyVinLocators);
-  }
-
-  async assertLegalDisclaimer(data: any) {
-    await this.assertSection(data, this.legalDisclaimerSectionLocators);
-  }
-
-  async assertStepByStep(data: any) {
-    await this.assertSection(data, this.stepByStepLocators);
-  }
-
-  async assertFAQ(data: any) {
-    await this.assertSection(data, this.faqSectionLocators);
-  }
-
-  async assertFooter(data: any) {
-    await this.assertSection(data, this.footerSectionLocators);
   }
 }

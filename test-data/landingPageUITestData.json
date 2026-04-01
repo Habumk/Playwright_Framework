@@ -7,8 +7,8 @@
 
   "heroSection": {
     "kbbSubLogo": { "visible": true },
-    "heading": { "visible": true, "text": "We'll Buy Your Car Hassle-Free." },
-    "subheading": { "visible": true, "text": "Find out how much your car is worth" }
+    "heroHeading": { "visible": true, "text": "We'll Buy Your Car Hassle-Free." },
+    "heroSubheading": { "visible": true, "text": "Find out how much your car is worth" }
   },
 
   "dealerInfoSection": {
@@ -19,9 +19,9 @@
   },
 
   "dynamicEntryForm": {
-    "vin": { "visible": true },
-    "licensePlate": { "visible": true },
-    "makeModel": { "visible": true },
+    "vinTab": { "visible": true },
+    "licensePlateTab": { "visible": true },
+    "makeModelTab": { "visible": true },
 
     "vinInput": { "visible": true },
 
@@ -32,14 +32,20 @@
   },
 
   "dynamicEntry_licensePlateFlow": {
+    "_flow": {
+      "trigger": "licensePlateTab"
+    },
     "vinInput": { "visible": false },
     "licensePlateInput": { "visible": true },
-    "state": { "visible": true }
+    "stateInput": { "visible": true }
   },
 
   "dynamicEntry_makeModelFlow": {
+    "_flow": {
+      "trigger": "makeModelTab"
+    },
     "vinInput": { "visible": false },
-    "makeModel": { "visible": true },
+    "makeModelInput": { "visible": true },
     "makeModelExample": { "visible": true }
   },
 
@@ -48,21 +54,20 @@
       "trigger": "startMyOffer",
       "vin":"5UXZV4C51D0E10627"
     },
-    "mileage": { "visible": true },
+    "mileageInput": { "visible": true },
     "next": { "visible": true }
   },
 
   "whereIsVinModal": {
     "_flow": {
-      "trigger": "whereIsMyVin",
-      "close": "closeButton",
-      "defaultVisible": false
+      "trigger": "whereIsMyVin"
+
     },
 
-    "heading": { "visible": true, "text": "Where's my VIN?" },
-    "description": { "visible": true },
-    "image": { "visible": true },
-    "closeButton": { "visible": true }
+    "whereIsVIHeading": { "visible": true, "text": "Where's my VIN?" },
+    "whereIsVINDescription": { "visible": true },
+    "whereIsVINImage": { "visible": true },
+    "whereIsVINCloseButton": { "visible": true }
   },
 
   "haveExistingOfferSection": {
@@ -72,59 +77,59 @@
       "defaultVisible": false
     },
 
-    "heading1": { "visible": true },
-    "subheading1": { "visible": true },
+    "haveExistingOfferHeading1": { "visible": true },
+    "haveExistingOfferSubheading1": { "visible": true },
     "emailInput": { "visible": true },
     "sendCodeButton": { "visible": true }
   },
 
   "whyEnterVinSection": {
-    "heading": { "visible": true, "text": "Why Enter My VIN" },
-    "subheading": { "visible": true },
-    "image": { "visible": true }
+    "whyEnterMyVINHeading": { "visible": true, "text": "Why Enter My VIN" },
+    "whyEnterMyVINSubheading": { "visible": true },
+    "whyEnterMyVINImage": { "visible": true }
   },
 
   "legalDisclaimerSection": {
-    "heading": { "visible": true },
-    "termsLink": { "visible": true }
+    "legalDisclaimerHeading": { "visible": true },
+    "legalDisclaimerTermsLink": { "visible": true }
   },
 
   "stepByStepSection": {
-    "Heading": { "visible": true },
-    "Subheading": { "visible": true },
+    "stepByStepHeading": { "visible": true },
+    "stepByStepSubheading": { "visible": true },
 
-    "Step1Image": { "visible": true },
-    "Step1Title": { "visible": true },
-    "Step1Description": { "visible": true },
+    "step1Image": { "visible": true },
+    "step1Title": { "visible": true },
+    "step1Description": { "visible": true },
 
-    "Step2Image": { "visible": true },
-    "Step2Title": { "visible": true },
-    "Step2Description": { "visible": true },
+    "step2Image": { "visible": true },
+    "step2Title": { "visible": true },
+    "step2Description": { "visible": true },
 
-    "Step3Image": { "visible": true },
-    "Step3Title": { "visible": true },
-    "Step3Description": { "visible": true },
+    "step3Image": { "visible": true },
+    "step3Title": { "visible": true },
+    "step3Description": { "visible": true },
 
-    "startMyOfferButton": { "visible": true }
+    "startMyOfferButton2": { "visible": true }
   },
 
   "faqSection": {
-    "heading": { "visible": true },
+    "faqHeading": { "visible": true },
     "myInstantCashOffer": { "visible": true },
     "myCar": { "visible": true },
     "droppingOff": { "visible": true },
     "contactUs": { "visible": true },
-    "startMyOfferButton": { "visible": true }
+    "startMyOfferButton3": { "visible": true }
   },
 
   "footerSection": {
     "globalFooter": { "visible": true },
-    "heading": { "visible": true, "text": "How Can We Help" },
+    "footerHeading": { "visible": true, "text": "How Can We Help" },
     "workingHours": { "visible": true },
     "phoneNumber": { "visible": true },
     "emailAddress": { "visible": true },
     "faqLink": { "visible": true },
-    "disclaimer": { "visible": true },
-    "termsLink": { "visible": true }
+    "footerDisclaimer": { "visible": true },
+    "footerTermsLink": { "visible": true }
   }
 }

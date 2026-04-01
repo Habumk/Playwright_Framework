@@ -13,7 +13,7 @@ test.describe('Instant Cash Offer - Happy Path', () => {
     vehicleData.forEach((data: any) => {
         // Determine entry type and create test label
         const entryType = data.landingPageData.entryType;
-        const entryValue = entryType === 'vin' 
+        const entryValue = entryType === 'vinTab' 
           ? data.landingPageData.vinInput.vin 
           : data.landingPageData.licensePlateInput.licensePlate;
         

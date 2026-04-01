@@ -1,7 +1,7 @@
 [
   {
     "landingPageData": {
-      "entryType": "vin",
+      "entryType": "vinTab",
       "vinInput": {
         "vin": "5UXZV4C51D0E10627"
       },
@@ -60,9 +60,8 @@
     }
   },
   {
-    "url": "/instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/",
     "landingPageData": {
-      "entryType": "licensePlate",
+      "entryType": "licensePlateTab",
       "vinInput": null,
       "licensePlateInput": {
         "licensePlate": "HERS",
