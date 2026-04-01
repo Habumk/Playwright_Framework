@@ -1,7 +1,7 @@
 {
   "headerSection": {
     "globalHeader": { "visible": true },
-    "kbbLogo": { "visible": true, "text": "Kelley Blue Book" },
+    "kbbLogo": { "visible": true },
     "kbbLogoSecond": { "visible": true }
   },
 
@@ -19,63 +19,63 @@
   },
 
   "dynamicEntryForm": {
-    "_flow": {
-      "default": "vin",
-      "vin": "5UXZV4C51D0E10627",
-      "mileage": "100000"
-    },
-
     "vin": { "visible": true },
     "licensePlate": { "visible": true },
     "makeModel": { "visible": true },
 
     "vinInput": { "visible": true },
-    "licensePlateInput": { "visible": false },
-    "state": { "visible": false },
-    "mileage": { "visible": false },
 
-    "startMyOffer": { "visible": true, "text": "Start My Offer" },
-    "next": { "visible": false },
-    "continue": { "visible": false },
-
+    "startMyOffer": { "visible": true },
     "whereIsMyVin": { "visible": true },
-    "haveExistingOffer": { "visible": true },
+    "haveExistingOffer": { "visible": true }
 
+  },
+
+  "dynamicEntry_licensePlateFlow": {
+    "vinInput": { "visible": false },
+    "licensePlateInput": { "visible": true },
+    "state": { "visible": true }
+  },
+
+  "dynamicEntry_makeModelFlow": {
+    "vinInput": { "visible": false },
+    "makeModel": { "visible": true },
     "makeModelExample": { "visible": true }
+  },
+
+  "dynamicEntry_mileageFlow": {
+    "_flow": {
+      "trigger": "startMyOffer",
+      "vin":"5UXZV4C51D0E10627"
+    },
+    "mileage": { "visible": true },
+    "next": { "visible": true }
   },
 
   "whereIsVinModal": {
     "_flow": {
       "trigger": "whereIsMyVin",
+      "close": "closeButton",
       "defaultVisible": false
     },
 
-    "heading": { "visible": false, "text": "Where Is My VIN?" },
-    "description": { "visible": false },
-    "image": { "visible": false },
-    "closeButton": { "visible": false }
+    "heading": { "visible": true, "text": "Where's my VIN?" },
+    "description": { "visible": true },
+    "image": { "visible": true },
+    "closeButton": { "visible": true }
   },
 
   "haveExistingOfferSection": {
     "_flow": {
       "trigger": "haveExistingOffer",
+      "close": "startANewOfferButton",
       "defaultVisible": false
     },
 
-    "heading1": { "visible": false },
-    "heading2": { "visible": false },
-    "subheading1": { "visible": false },
-    "subheading2": { "visible": false },
-
-    "emailInput": { "visible": false },
-    "verificationCodeInput": { "visible": false },
-
-    "sendCodeButton": { "visible": false },
-    "accessMyOfferButton": { "visible": false },
-    "resendCodeButton": { "visible": false },
-
-    "didntReceiveEmailText": { "visible": false },
-    "startANewOfferButton": { "visible": false }
+    "heading1": { "visible": true },
+    "subheading1": { "visible": true },
+    "emailInput": { "visible": true },
+    "sendCodeButton": { "visible": true }
   },
 
   "whyEnterVinSection": {
@@ -105,7 +105,7 @@
     "Step3Title": { "visible": true },
     "Step3Description": { "visible": true },
 
-    "startMyOfferButton": { "visible": false }
+    "startMyOfferButton": { "visible": true }
   },
 
   "faqSection": {
@@ -114,7 +114,6 @@
     "myCar": { "visible": true },
     "droppingOff": { "visible": true },
     "contactUs": { "visible": true },
-
     "startMyOfferButton": { "visible": true }
   },
 
@@ -124,9 +123,8 @@
     "workingHours": { "visible": true },
     "phoneNumber": { "visible": true },
     "emailAddress": { "visible": true },
-
     "faqLink": { "visible": true },
-    "disclaimer": { "visible": false },
+    "disclaimer": { "visible": true },
     "termsLink": { "visible": true }
   }
 }
