@@ -399,15 +399,17 @@ export class LandingPage extends BasePage {
     await this.click(triggerLocator);
   }
 
-  async assertDynamicEntrySection(sectionData: any) {
-    await this.assertSection(sectionData);
-  }
+  // async assertDynamicEntrySection(sectionData: any) {
+  //   await this.assertSection(sectionData);
+  // }
 
-  async assertMileageEntrySection(sectionData: any) {
-    await this.assertSection(sectionData);
-  }
+  // async assertMileageEntrySection(sectionData: any) {
+  //   await this.assertSection(sectionData);
+  // }
 
-  async assertHaveExistingOfferSection(sectionData: any) {
-    await this.assertSection(sectionData);
-  }
+  // async assertHaveExistingOfferSection(sectionData: any) {
+  //   await this.assertSection(sectionData);
+  // }
+
+  
 }

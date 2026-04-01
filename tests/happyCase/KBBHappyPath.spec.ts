@@ -1,5 +1,5 @@
-import { test, expect } from '../../../fixtures/testFixtures.js';
-import { loadJsonData } from '../../../utils/data.util.js';
+import { test, expect } from '../../fixtures/testFixtures.js';
+import { loadJsonData } from '../../utils/data.util.js';
 
 const vehicleData = loadJsonData('./test-data/happyCaseData.json');
 
