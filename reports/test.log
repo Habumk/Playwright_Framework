@@ -4348,3 +4348,242 @@
 [2026-04-01T15:53:18.220Z] [INFO] [ASSERT] Contain Text → expected: *Not all vehicles are eligible for an Instant Cash Offer.
 [2026-04-01T15:53:18.241Z] [INFO] [ASSERT] Visible
 [2026-04-01T15:53:18.264Z] [INFO] [ASSERT] Contain Text → expected: Program Terms and Conditions
+[2026-04-02T02:38:48.954Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T02:38:48.994Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T02:39:00.471Z] [INFO] Click element
+[2026-04-02T02:39:00.793Z] [INFO] [ASSERT] Visible
+[2026-04-02T02:39:00.851Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T02:39:01.469Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T02:39:03.324Z] [INFO] Click element
+[2026-04-02T02:39:03.653Z] [INFO] [ASSERT] Visible
+[2026-04-02T02:39:03.804Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T02:39:04.594Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T02:39:14.351Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T02:39:17.797Z] [INFO] Click element
+[2026-04-02T02:39:19.125Z] [INFO] Click element
+[2026-04-02T02:39:19.417Z] [INFO] [ASSERT] Visible
+[2026-04-02T02:39:19.463Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T02:39:20.125Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T02:39:30.406Z] [INFO] Click element
+[2026-04-02T02:39:34.908Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T02:39:39.964Z] [INFO] Type element: 5UXZV4C51D0E10627
+[2026-04-02T02:39:42.051Z] [INFO] Click element
+[2026-04-02T02:39:45.408Z] [INFO] Click element
+[2026-04-02T02:39:45.585Z] [INFO] [ASSERT] Visible
+[2026-04-02T02:39:45.634Z] [INFO] [ASSERT] Contain Text → expected: Please enter your mileage.
+[2026-04-02T02:39:45.985Z] [INFO] Type element: 5UXZV4C51D0E10627
+[2026-04-02T02:39:46.212Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T02:39:48.051Z] [INFO] Click element
+[2026-04-02T02:39:49.796Z] [INFO] Click element
+[2026-04-02T02:39:50.698Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T02:39:56.059Z] [INFO] Click element
+[2026-04-02T02:40:01.473Z] [INFO] Click element
+[2026-04-02T02:40:03.269Z] [INFO] Click element
+[2026-04-02T02:40:04.452Z] [INFO] Click element
+[2026-04-02T03:54:19.421Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:54:19.422Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:54:50.631Z] [INFO] Click element
+[2026-04-02T03:54:50.902Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:54:50.950Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T03:54:51.843Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:55:01.344Z] [INFO] Click element
+[2026-04-02T03:55:01.538Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:55:02.047Z] [INFO] [ASSERT] Contain Text → expected: We couldn't find that VIN. Please re-enter it.
+[2026-04-02T03:55:02.588Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:55:10.192Z] [INFO] Click element
+[2026-04-02T03:55:10.588Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:55:10.642Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T03:55:11.253Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:55:31.634Z] [INFO] Click element
+[2026-04-02T03:55:31.924Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:55:31.990Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T03:55:33.240Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:55:42.194Z] [INFO] Click element
+[2026-04-02T03:55:42.365Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:55:42.890Z] [INFO] [ASSERT] Contain Text → expected: We couldn't find that VIN. Please re-enter it.
+[2026-04-02T03:55:42.994Z] [INFO] Click element
+[2026-04-02T03:55:43.329Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:55:43.395Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T03:55:43.659Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:55:44.923Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:55:55.998Z] [INFO] Click element
+[2026-04-02T03:55:56.710Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:55:57.210Z] [INFO] Click element
+[2026-04-02T03:56:00.307Z] [INFO] Click element
+[2026-04-02T03:56:00.573Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:56:00.627Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T03:56:01.281Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:56:05.273Z] [INFO] Click element
+[2026-04-02T03:56:06.535Z] [INFO] Click element
+[2026-04-02T03:56:06.779Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:56:06.849Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T03:56:07.438Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:56:11.705Z] [INFO] Click element
+[2026-04-02T03:56:13.026Z] [INFO] Click element
+[2026-04-02T03:56:13.345Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:56:13.403Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T03:56:13.969Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:56:20.844Z] [INFO] Click element
+[2026-04-02T03:56:22.096Z] [INFO] Click element
+[2026-04-02T03:56:22.348Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:56:22.403Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T03:56:22.967Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:56:26.447Z] [INFO] Click element
+[2026-04-02T03:56:27.743Z] [INFO] Select dropdown option: 
+[2026-04-02T03:56:27.907Z] [INFO] Click element
+[2026-04-02T03:56:28.162Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:56:28.217Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T03:56:28.810Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:56:37.547Z] [INFO] Click element
+[2026-04-02T03:56:38.752Z] [INFO] Select dropdown option: CA
+[2026-04-02T03:56:38.763Z] [INFO] Click element
+[2026-04-02T03:56:38.864Z] [INFO] Click element
+[2026-04-02T03:56:39.506Z] [INFO] Click element
+[2026-04-02T03:56:39.736Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:56:39.819Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:56:39.878Z] [INFO] [ASSERT] Contain Text → expected: Based on information provided, this vehicle is ineligible for an Offer.
+[2026-04-02T03:56:40.387Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:56:55.970Z] [INFO] Click element
+[2026-04-02T03:56:55.972Z] [INFO] Click element
+[2026-04-02T03:56:56.633Z] [INFO] Click element
+[2026-04-02T03:56:56.663Z] [INFO] Click element
+[2026-04-02T03:56:56.906Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:56:56.951Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:56:56.963Z] [INFO] [ASSERT] Contain Text → expected: Based on information provided, this vehicle is ineligible for an Offer.
+[2026-04-02T03:56:57.022Z] [INFO] [ASSERT] Contain Text → expected: Based on information provided, this vehicle is ineligible for an Offer.
+[2026-04-02T03:56:57.627Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:56:57.695Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:57:08.272Z] [INFO] Type element: 5UXZV4C51D0E10627
+[2026-04-02T03:57:09.609Z] [INFO] Click element
+[2026-04-02T03:57:10.229Z] [INFO] Click element
+[2026-04-02T03:57:10.335Z] [INFO] Click element
+[2026-04-02T03:57:11.039Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:57:12.565Z] [INFO] Click element
+[2026-04-02T03:57:12.771Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:57:12.813Z] [INFO] [ASSERT] Contain Text → expected: Please enter your mileage.
+[2026-04-02T03:57:13.479Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:57:21.664Z] [INFO] Type element: 5UXZV4C51D0E10627
+[2026-04-02T03:57:23.688Z] [INFO] Click element
+[2026-04-02T03:57:23.967Z] [INFO] Type element: 5UXZV4C51D0E10627
+[2026-04-02T03:57:25.347Z] [INFO] Click element
+[2026-04-02T03:57:26.164Z] [INFO] Click element
+[2026-04-02T03:57:27.861Z] [INFO] Click element
+[2026-04-02T03:57:28.056Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:57:28.098Z] [INFO] [ASSERT] Contain Text → expected: The entered mileage is less than what we have on record. Please confirm before continuing.
+[2026-04-02T03:57:28.651Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:57:38.583Z] [INFO] Type element: 5UXZV4C51D0E10627
+[2026-04-02T03:57:39.288Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:57:40.627Z] [INFO] Click element
+[2026-04-02T03:57:43.349Z] [INFO] Click element
+[2026-04-02T03:57:43.560Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:57:44.010Z] [INFO] [ASSERT] Contain Text → expected: The entered mileage is higher than expected. Please confirm before continuing.
+[2026-04-02T03:57:44.590Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:57:49.160Z] [INFO] Type element: 5UXZV4C51D0E10627
+[2026-04-02T03:57:51.230Z] [INFO] Click element
+[2026-04-02T03:57:53.048Z] [INFO] Click element
+[2026-04-02T03:57:55.479Z] [INFO] Type element: 5UXZV4C51D0E10627
+[2026-04-02T03:57:57.511Z] [INFO] Click element
+[2026-04-02T03:57:59.231Z] [INFO] Click element
+[2026-04-02T04:05:22.315Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:05:22.316Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:05:35.929Z] [INFO] Click element
+[2026-04-02T04:05:36.198Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:05:36.241Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T04:05:36.574Z] [INFO] Click element
+[2026-04-02T04:05:36.944Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:05:36.945Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:05:37.040Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T04:05:37.586Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:05:49.691Z] [INFO] Click element
+[2026-04-02T04:05:49.882Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:05:50.154Z] [INFO] Click element
+[2026-04-02T04:05:50.401Z] [INFO] [ASSERT] Contain Text → expected: We couldn't find that VIN. Please re-enter it.
+[2026-04-02T04:05:50.587Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:05:50.645Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T04:05:51.054Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:05:51.294Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:06:01.065Z] [INFO] Click element
+[2026-04-02T04:06:01.319Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:06:01.360Z] [INFO] [ASSERT] Contain Text → expected: A VIN must contain exactly 17 characters.
+[2026-04-02T04:06:01.935Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:06:02.474Z] [INFO] Click element
+[2026-04-02T04:06:02.642Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:06:03.576Z] [INFO] [ASSERT] Contain Text → expected: We couldn't find that VIN. Please re-enter it.
+[2026-04-02T04:06:04.024Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:06:13.894Z] [INFO] Click element
+[2026-04-02T04:06:14.636Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:06:15.960Z] [INFO] Click element
+[2026-04-02T04:06:18.991Z] [INFO] Click element
+[2026-04-02T04:06:19.235Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:06:19.292Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T04:06:19.877Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:06:25.171Z] [INFO] Click element
+[2026-04-02T04:06:26.682Z] [INFO] Click element
+[2026-04-02T04:06:26.971Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:06:27.028Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T04:06:27.582Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:06:30.564Z] [INFO] Click element
+[2026-04-02T04:06:32.046Z] [INFO] Click element
+[2026-04-02T04:06:32.279Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:06:32.333Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T04:06:32.964Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:06:36.762Z] [INFO] Click element
+[2026-04-02T04:06:38.053Z] [INFO] Click element
+[2026-04-02T04:06:38.327Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:06:38.371Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T04:06:39.003Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:06:48.279Z] [INFO] Click element
+[2026-04-02T04:06:48.595Z] [INFO] Click element
+[2026-04-02T04:06:49.538Z] [INFO] Select dropdown option: 
+[2026-04-02T04:06:49.667Z] [INFO] Click element
+[2026-04-02T04:06:49.844Z] [INFO] Select dropdown option: CA
+[2026-04-02T04:06:49.934Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:06:49.984Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
+[2026-04-02T04:06:50.017Z] [INFO] Click element
+[2026-04-02T04:06:50.586Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:06:50.866Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:07:00.940Z] [INFO] Click element
+[2026-04-02T04:07:01.115Z] [INFO] Click element
+[2026-04-02T04:07:01.604Z] [INFO] Click element
+[2026-04-02T04:07:01.806Z] [INFO] Click element
+[2026-04-02T04:07:01.898Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:07:01.942Z] [INFO] [ASSERT] Contain Text → expected: Based on information provided, this vehicle is ineligible for an Offer.
+[2026-04-02T04:07:02.099Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:07:02.143Z] [INFO] [ASSERT] Contain Text → expected: Based on information provided, this vehicle is ineligible for an Offer.
+[2026-04-02T04:07:02.575Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:07:02.797Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:07:15.543Z] [INFO] Click element
+[2026-04-02T04:07:16.102Z] [INFO] Click element
+[2026-04-02T04:07:16.127Z] [INFO] Click element
+[2026-04-02T04:07:16.353Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:07:16.395Z] [INFO] [ASSERT] Contain Text → expected: Based on information provided, this vehicle is ineligible for an Offer.
+[2026-04-02T04:07:16.838Z] [INFO] Click element
+[2026-04-02T04:07:17.083Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:07:17.585Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:07:27.673Z] [INFO] Fill element: 5UXZV4C51D0E10627
+[2026-04-02T04:07:27.899Z] [INFO] Click element
+[2026-04-02T04:07:28.171Z] [INFO] Fill element: 5UXZV4C51D0E10627
+[2026-04-02T04:07:28.485Z] [INFO] Click element
+[2026-04-02T04:07:30.284Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:07:30.381Z] [INFO] Click element
+[2026-04-02T04:07:30.549Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:07:30.596Z] [INFO] [ASSERT] Contain Text → expected: Please enter your mileage.
+[2026-04-02T04:07:31.102Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:07:39.886Z] [INFO] Fill element: 5UXZV4C51D0E10627
+[2026-04-02T04:07:40.124Z] [INFO] Click element
+[2026-04-02T04:07:41.815Z] [INFO] Click element
+[2026-04-02T04:07:42.081Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:07:42.154Z] [INFO] [ASSERT] Contain Text → expected: The entered mileage is less than what we have on record. Please confirm before continuing.
+[2026-04-02T04:07:42.743Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:07:44.584Z] [INFO] Fill element: 5UXZV4C51D0E10627
+[2026-04-02T04:07:44.813Z] [INFO] Click element
+[2026-04-02T04:07:46.545Z] [INFO] Click element
+[2026-04-02T04:07:46.738Z] [INFO] [ASSERT] Visible
+[2026-04-02T04:07:47.679Z] [INFO] [ASSERT] Contain Text → expected: The entered mileage is higher than expected. Please confirm before continuing.
+[2026-04-02T04:07:48.189Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T04:07:56.689Z] [INFO] Fill element: 5UXZV4C51D0E10627
+[2026-04-02T04:07:56.961Z] [INFO] Click element
+[2026-04-02T04:07:58.782Z] [INFO] Click element
+[2026-04-02T04:08:01.070Z] [INFO] Fill element: 5UXZV4C51D0E10627
+[2026-04-02T04:08:01.281Z] [INFO] Click element
+[2026-04-02T04:08:02.928Z] [INFO] Click element

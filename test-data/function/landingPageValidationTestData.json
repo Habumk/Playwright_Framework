@@ -1,0 +1,262 @@
+{
+  "validationTests": [
+    {
+      "name": "VIN - empty",
+      "field": "vinInput",
+      "value": "",
+      "submit": "startMyOffer",
+      "error": "vinError",
+      "expectedError": "A VIN must contain exactly 17 characters.",
+      "shouldPass": false
+    },
+    {
+      "name": "VIN - invalid length - shorter than 17",
+      "field": "vinInput",
+      "value": "123",
+      "submit": "startMyOffer",
+      "error": "vinError",
+      "expectedError": "A VIN must contain exactly 17 characters.",
+      "shouldPass": false
+    },
+    {
+      "name": "VIN - invalid length - longer than 17 - input adjusted to 17 characters",
+      "field": "vinInput",
+      "value": "12345678901234567890",
+      "submit": "startMyOffer",
+      "error": "vinErrorWrongVIN",
+      "expectedError": "We couldn't find that VIN. Please re-enter it.",
+      "shouldPass": false
+    },
+    {
+      "name": "VIN - special characters",
+      "field": "vinInput",
+      "value": "123!@#45678901234",
+      "submit": "startMyOffer",
+      "error": "vinError",
+      "expectedError": "A VIN must contain exactly 17 characters.",
+      "shouldPass": false
+    },
+    {
+      "name": "VIN - invalid format - input contains spaces",
+      "field": "vinInput",
+      "value": "123 456 789012345",
+      "submit": "startMyOffer",
+      "error": "vinError",
+      "expectedError": "A VIN must contain exactly 17 characters.",
+      "shouldPass": false
+    },
+    {
+      "name": "VIN - Wrong VIN - 17 characters but not found in system",
+      "field": "vinInput",
+      "value": "12345678911111111",
+      "submit": "startMyOffer",
+      "error": "vinErrorWrongVIN",
+      "expectedError": "We couldn't find that VIN. Please re-enter it.",
+      "shouldPass": false
+    },
+    {
+      "name": "VIN - valid",
+      "field": "vinInput",
+      "value": "5UXZV4C51D0E10627",
+      "submit": "startMyOffer",
+      "shouldPass": true
+    },
+    {
+      "name": "License Plate - empty license plate",
+      "_flow": {
+        "trigger": "licensePlateTab"
+      },
+      "field": "licensePlateInput",
+      "value": "",
+      "submit": "startMyOffer",
+      "error": "licensePlateError",
+      "expectedError": "Enter your License Plate and State.",
+      "shouldPass": false
+    },
+    {
+      "name": "License Plate - invalid length - longer than 10 characters - input adjusted to 10 characters",
+      "_flow": {
+        "trigger": "licensePlateTab"
+      },
+      "field": "licensePlateInput",
+      "value": "ABCDEFGHIJK",
+      "submit": "startMyOffer",
+      "error": "licensePlateError",
+      "expectedError": "Enter your License Plate and State.",
+      "shouldPass": false
+    },
+    {
+      "name": "License Plate - special characters",
+      "_flow": {
+        "trigger": "licensePlateTab"
+      },
+      "field": "licensePlateInput",
+      "value": "ABC!@#",
+      "submit": "startMyOffer",
+      "error": "licensePlateError",
+      "expectedError": "Enter your License Plate and State.",
+      "shouldPass": false
+    },
+    {
+      "name": "License Plate - empty state",
+      "_flow": {
+        "trigger": "licensePlateTab"
+      },
+      "field": "licensePlateInput",
+      "value": "ABC123",
+      "submit": "startMyOffer",
+      "error": "licensePlateError",
+      "expectedError": "Enter your License Plate and State.",
+      "shouldPass": false
+    },
+    {
+      "name": "License Plate - empty license plate and state",
+      "_flow": {
+        "trigger": "licensePlateTab"
+      },
+      "field": "licensePlateInput",
+      "value": "",
+      "extraFields": {
+        "stateInput": ""
+      },
+      "submit": "startMyOffer",
+      "error": "licensePlateError",
+      "expectedError": "Enter your License Plate and State.",
+      "shouldPass": false
+    },
+    {
+      "name": "License Plate - valid",
+      "_flow": {
+        "trigger": "licensePlateTab"
+      },
+      "field": "licensePlateInput",
+      "value": "ABC123",
+      "extraFields": {
+        "stateInput": "CA"
+      },
+      "submit": "startMyOffer",
+      "shouldPass": true
+    },
+    {
+      "name": "Make Model - empty",
+      "_flow": {
+        "trigger": "makeModelTab"
+      },
+      "field": "makeModelInput",
+      "value": "",
+      "submit": "startMyOffer",
+      "error": "makeModelError",
+      "expectedError": "Based on information provided, this vehicle is ineligible for an Offer.",
+      "shouldPass": false
+    },
+    {
+      "name": "Make Model - special characters",
+      "_flow": {
+        "trigger": "makeModelTab"
+      },
+      "field": "makeModelInput",
+      "value": "Honda!@#",
+      "submit": "startMyOffer",
+      "error": "makeModelError",
+      "expectedError": "Based on information provided, this vehicle is ineligible for an Offer.",
+      "shouldPass": false
+    },
+    {
+      "name": "Make Model - Wrong Make Model - valid but not found in system",
+      "_flow": {
+        "trigger": "makeModelTab"
+      },
+      "field": "makeModelInput",
+      "value": "cut kit",
+      "submit": "startMyOffer",
+      "error": "makeModelError",
+      "expectedError": "Based on information provided, this vehicle is ineligible for an Offer.",
+      "shouldPass": false
+    },
+    {
+      "name": "Make Model - valid",
+      "_flow": {
+        "trigger": "makeModelTab"
+      },
+      "field": "makeModelInput",
+      "value": "2013 BMW X5 xDrive35i Premium Sport Utility 4D",
+      "submit": "startMyOffer",
+      "shouldPass": true
+    },
+    {
+      "name": "Mileage - empty",
+      "_flow": {
+        "trigger": "startMyOffer",
+        "vin": "5UXZV4C51D0E10627"
+      },
+      "field": "mileageInput",
+      "value": "",
+      "submit": "next",
+      "error": "mileageError",
+      "expectedError": "Please enter your mileage.",
+      "shouldPass": false
+    },
+    {
+      "name": "Mileage - not a number - contains letters, space and special characters",
+      "_flow": {
+        "trigger": "startMyOffer",
+        "vin": "5UXZV4C51D0E10627"
+      },
+      "field": "mileageInput",
+      "value": "abc !@#",
+      "disable": true,
+      "submit": "next",
+      "error": "mileageError",
+      "expectedError": "Please enter your mileage.",
+      "shouldPass": false
+    },
+    {
+      "name": "Mileage - unexpected mileage - less than expected for vehicle age",
+      "_flow": {
+        "trigger": "startMyOffer",
+        "vin": "5UXZV4C51D0E10627"
+      },
+      "field": "mileageInput",
+      "value": "1",
+      "submit": "next",
+      "error": "mileageErrorLessThanExpected",
+      "expectedError": "The entered mileage is less than what we have on record. Please confirm before continuing.",
+      "shouldPass": false
+    },
+    {
+      "name": "Mileage - unexpected mileage - higher than expected for vehicle age",
+      "_flow": {
+        "trigger": "startMyOffer",
+        "vin": "5UXZV4C51D0E10627"
+      },
+      "field": "mileageInput",
+      "value": "9999999",
+      "submit": "next",
+      "error": "mileageErrorHigherThanExpected",
+      "expectedError": "The entered mileage is higher than expected. Please confirm before continuing.",
+      "shouldPass": false
+    },
+    {
+      "name": "Mileage - invalid length - longer than 6 numeric characters - input adjusted to 6 numeric characters",
+      "_flow": {
+        "trigger": "startMyOffer",
+        "vin": "5UXZV4C51D0E10627"
+      },
+      "field": "mileageInput",
+      "value": "1234567",
+      "submit": "next",
+      "shouldPass": true
+    },
+    {
+      "name": "Mileage - valid",
+      "_flow": {
+        "trigger": "startMyOffer",
+        "vin": "5UXZV4C51D0E10627"
+      },
+      "field": "mileageInput",
+      "value": "100000",
+      "submit": "next",
+      "shouldPass": true
+    }
+  ]
+}

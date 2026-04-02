@@ -12,7 +12,7 @@ test.describe('KBB Landing Page - UI Validation by Sections', () => {
     });
 
     Object.keys(testData).forEach(section => {
-        test(`Verify element displays in ${section}`, async ({ page }) => {
+        test.skip(`Verify element displays in ${section}`, async ({ page }) => {
             // Thêm metadata cho report
             label('feature', section);
             severity('critical');

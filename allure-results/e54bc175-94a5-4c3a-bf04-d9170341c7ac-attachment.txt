@@ -1,0 +1,6 @@
+[2026-04-02T03:56:13.969Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:56:26.447Z] [INFO] Click element
+[2026-04-02T03:56:27.743Z] [INFO] Select dropdown option: 
+[2026-04-02T03:56:27.907Z] [INFO] Click element
+[2026-04-02T03:56:28.162Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:56:28.217Z] [INFO] [ASSERT] Contain Text → expected: Enter your License Plate and State.
