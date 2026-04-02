@@ -1,6 +1,6 @@
 import { test } from '@playwright/test';
 import { LandingPage } from '../../pages/LandingPage.js';
-import testData from '../../test-data/landingPageUITestData.json' with { type: 'json' };
+import testData from '../../test-data/ui/landingPageUITestData.json' with { type: 'json' };
 import { label, severity, owner, step, attachment } from 'allure-js-commons';
 
 test.describe('KBB Landing Page - UI Validation by Sections', () => {
