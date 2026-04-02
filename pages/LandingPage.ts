@@ -22,7 +22,7 @@ type DynamicEntrySecondaryButton = 'whereIsMyVin' | 'haveExistingOffer';
 type DynamicInputFields = 'vinInput' | 'licensePlateInput' | 'stateInput' | 'makeModelInput' | 'mileageInput';
 type DynamicInputPlaceholders = 'vinPlaceholder' | 'licensePlatePlaceholder' | 'statePlaceholder' | 'makeModelPlaceholder' | 'mileagePlaceholder';
 type SubmitButton = 'startMyOffer' | 'next' | 'continue' | 'changeVehicle';
-type DynamicEntryErrorField = 'vinError' | 'licensePlateError' | 'makeModelError' | 'mileageError';
+type DynamicEntryErrorField = 'vinError' | "vinErrorWrongVIN" | 'licensePlateError' | 'makeModelError' | 'mileageError' | 'mileageErrorLessThanExpected' | "mileageErrorHigherThanExpected";
 type MakeModelFlowText = 'makeModelExample';
 
 // Where is my VIN modal
@@ -147,9 +147,12 @@ export class LandingPage extends BasePage {
 
     this.dynamicEntryErrorMessages = {
       vinError: page.getByText(/A VIN must contain exactly 17 characters./i),
+      vinErrorWrongVIN: page.getByText(/We couldn't find that VIN. Please re-enter it./i),
       licensePlateError: page.getByText(/Enter your License Plate and State./i),
       makeModelError: page.getByText(/Based on information provided, this vehicle is ineligible for an Offer./i),
-      mileageError: page.getByText(/Please enter your mileage./i)
+      mileageError: page.getByText(/Please enter your mileage./i),
+      mileageErrorLessThanExpected: page.getByText(/The entered mileage is less than what we have on record. Please confirm before continuing./i),
+      mileageErrorHigherThanExpected: page.getByText(/The entered mileage is higher than expected. Please confirm before continuing./i)
     };
 
     this.dynamicEntrySecondaryButtons = {
@@ -381,7 +384,7 @@ export class LandingPage extends BasePage {
     if (flow.trigger === 'startMyOffer') {
       // fill VIN BEFORE clicking Start My Offer if VIN data is provided in test data
       if (flow.vin) {
-        await this.type(this.dynamicInputLocators.vinInput, flow.vin);
+        await this.fill(this.dynamicInputLocators.vinInput, flow.vin);
       }
       await this.click(triggerLocator);
       return;
@@ -411,5 +414,58 @@ export class LandingPage extends BasePage {
   //   await this.assertSection(sectionData);
   // }
 
-  
+  async validateFieldFromData(data: any) {
+    const allLocators = this.getAllLocators();
+
+    // ===== FLOW =====
+    if (data._flow) {
+      await this.handleTrigger(data._flow, allLocators);
+    }
+
+    const field = allLocators[data.field];
+    const disable = data.disable;
+    const submitButton = allLocators[data.submit];
+    const errorLocator = data.error ? allLocators[data.error] : undefined;
+
+    if (!field || !submitButton) {
+      throw new Error(`Missing locator: ${data.field} or ${data.submit}`);
+    }
+
+    // ===== FILL MAIN FIELD =====
+    await field.fill('');
+    if (data.value !== undefined) {
+      await field.fill(data.value);
+    }
+
+    // ===== HANDLE EXTRA FIELDS (Ex: stateInput) =====
+    if (data.extraFields) {
+      for (const key in data.extraFields) {
+        const extraLocator = allLocators[key];
+        const value = data.extraFields[key];
+
+        if (!extraLocator) continue;
+
+        await this.selectDropdownOption(extraLocator, value);
+      }
+    }
+
+    if (disable !== undefined) {
+      return;
+    }
+    else {
+      // ===== SUBMIT =====
+      await this.click(submitButton);
+    }
+
+    // ===== ASSERT =====
+    if (data.shouldPass) {
+      // tuỳ flow → ví dụ check sang mileage hoặc next step
+      return;
+    }
+
+    if (errorLocator && data.expectedError) {
+      await this.expectVisible(errorLocator);
+      await this.expectContainText(errorLocator, data.expectedError);
+    }
+  }
 }

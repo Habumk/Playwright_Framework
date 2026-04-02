@@ -1,0 +1,6 @@
+[2026-04-02T03:56:57.695Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-02T03:57:08.272Z] [INFO] Type element: 5UXZV4C51D0E10627
+[2026-04-02T03:57:10.335Z] [INFO] Click element
+[2026-04-02T03:57:12.565Z] [INFO] Click element
+[2026-04-02T03:57:12.771Z] [INFO] [ASSERT] Visible
+[2026-04-02T03:57:12.813Z] [INFO] [ASSERT] Contain Text → expected: Please enter your mileage.

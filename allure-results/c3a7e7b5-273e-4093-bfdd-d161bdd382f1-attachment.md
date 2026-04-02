@@ -1,0 +1,227 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e4]:
+    - generic [ref=e7]:
+      - img "Kelley Blue Book" [ref=e8]
+      - img "Kelley Blue Book" [ref=e9]
+    - generic [ref=e17]:
+      - generic [ref=e23]:
+        - generic [ref=e24]:
+          - generic [ref=e25]:
+            - img [ref=e27]
+            - heading "We'll Buy Your Car Hassle-Free." [level=1] [ref=e64]
+            - heading "Find out how much your car is worth with Kelley Blue Book's Instant Cash Offer. In minutes we'll extend an Offer to buy it. Get cash or use it for a new car. It's that simple. Plus the Offer is good for 7 days." [level=2] [ref=e65]
+          - generic [ref=e70]:
+            - generic [ref=e72]:
+              - generic [ref=e73]:
+                - generic [ref=e74]:
+                  - generic [ref=e77]:
+                    - generic [ref=e79] [cursor=pointer]: VIN
+                    - generic [ref=e81] [cursor=pointer]: License Plate
+                    - generic [ref=e83] [cursor=pointer]: Make Model
+                  - link "Have an existing Offer?" [ref=e85] [cursor=pointer]:
+                    - /url: "#"
+                - generic [ref=e88]:
+                  - generic [ref=e93]:
+                    - textbox "Enter the 17-digit VIN" [ref=e94]
+                    - generic: Enter the 17-digit VIN
+                  - link "Where is my VIN?" [ref=e97] [cursor=pointer]:
+                    - /url: "#"
+                  - button "Start My Offer" [ref=e100] [cursor=pointer]:
+                    - generic [ref=e101]: Start My Offer
+              - generic [ref=e102]:
+                - img "why-vin" [ref=e104]
+                - generic [ref=e105]:
+                  - generic [ref=e106]: Why Enter My VIN?
+                  - generic [ref=e107]: Unlock your car's style, equipment and more, by simply entering your VIN or License Plate.
+            - generic [ref=e109]:
+              - text: "*For limitations, see the Kelley Blue Book"
+              - link "Program Terms and Conditions" [ref=e111] [cursor=pointer]:
+                - /url: "#"
+        - generic [ref=e112]:
+          - generic [ref=e113]:
+            - generic [ref=e114]: "Proud Participating Dealer:"
+            - generic [ref=e115]: ALASKA 2
+            - generic [ref=e116]: 555-555-5785
+          - img "dealer-check" [ref=e117]
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - generic [ref=e126]:
+            - generic [ref=e127]:
+              - heading "Turn Your Vehicle Into Cash the Easy Way" [level=2] [ref=e128]
+              - heading "Your no-obligation Offer is minutes away." [level=3] [ref=e129]
+            - generic [ref=e130]:
+              - generic [ref=e131]:
+                - img "man-with-check" [ref=e132]
+                - generic [ref=e133]:
+                  - generic [ref=e134]: We’ll Make You an Offer
+                  - generic [ref=e135]: With your free, no-obligation Offer you’ll know exactly what you’ll get for your vehicle.
+              - generic [ref=e136]:
+                - img "car-at-dealer" [ref=e137]
+                - generic [ref=e138]:
+                  - generic [ref=e139]: Bring in Your Car and Offer
+                  - generic [ref=e140]: They’ll verify the Offer using the same questions you answered at home.
+              - generic [ref=e141]:
+                - img "car-and-money" [ref=e142]
+                - generic [ref=e143]:
+                  - generic [ref=e144]: Decide to Get Paid or Trade
+                  - generic [ref=e145]: If you’re looking for that next car or just need the cash, your Offer is the same either way.
+          - button "Start My Offer" [ref=e148] [cursor=pointer]
+        - generic [ref=e149]:
+          - generic [ref=e152]:
+            - heading "Frequently Asked Questions" [level=2] [ref=e154]
+            - generic [ref=e157]:
+              - generic [ref=e158] [cursor=pointer]:
+                - img [ref=e161]
+                - generic [ref=e165]: My Instant Cash Offer
+              - generic:
+                - generic [ref=e167]: What Is A Kelley Blue Book® Instant Cash Offer?
+                - generic [ref=e169]: The Kelley Blue Book® Instant Cash Offer is a real offer for a specific amount to purchase a consumer’s car or apply the amount toward another car. The Offer is valid for 7 days and can be immediately redeemed during business hours at any Participating Dealer, pending inspection. It is based on specific elements of the consumer’s car, like installed options, specific condition (such as dents and mechanical issues) and local market demand.
+                - generic [ref=e171]: How Is My Instant Cash Offer Calculated?
+                - generic [ref=e173]: "We calculate your Instant Cash Offer using a proprietary tool that accounts for fluctuating market conditions and used car prices that may vary from day to day, like home or stock prices. The calculation includes multiple data sources and is based on factors that affect used car pricing such as:"
+                - list [ref=e175]:
+                  - listitem [ref=e176]: Your Specific Vehicle Details
+                - list [ref=e178]:
+                  - listitem [ref=e179]: Our tool factors in details that are specific to your vehicle and critical to its evaluation, including mechanical condition, options, interior and exterior, mileage, year, make and model.
+                - list [ref=e181]:
+                  - listitem [ref=e182]: Supply and Demand
+                - list [ref=e184]:
+                  - listitem [ref=e185]: Consumers have a large role in determining a car's value. When more buyers demand a particular vehicle, and its inventory is down, the value goes up. For example, when gas prices are at a premium, fuel-efficient vehicles may be in higher demand and sell for higher prices.
+                - list [ref=e187]:
+                  - listitem [ref=e188]: Historical Trends
+                - list [ref=e190]:
+                  - listitem [ref=e191]: Historically, some cars hold their value and are in higher demand than others. Similarly, sometimes transaction prices for vehicles steadily increase over time, making those cars a more sought after commodity.
+                - list [ref=e193]:
+                  - listitem [ref=e194]: Regional Differences
+                - list [ref=e196]:
+                  - listitem [ref=e197]: Buyers may be willing to pay sellers higher prices for the same vehicle depending on regional differences. For example, buyers in rural areas may consider large trucks more valuable than buyers in a city where parking spaces are tight.
+                - list [ref=e199]:
+                  - listitem [ref=e200]: Local Market Influences
+                - list [ref=e202]:
+                  - listitem [ref=e203]: We also take into account comparable vehicle sales in your area - this information may include dealer sales data, auction prices, and private seller prices from local advertisements.
+                - generic [ref=e205]: Am I obligated to redeem my Instant Cash Offer?
+                - generic [ref=e207]: No. There is no obligation to trade-in or sell your car by simply receiving an Offer. The choice is yours.
+                - generic [ref=e209]: How is an Instant Cash Offer different from Trade-in Value Range?
+                - generic [ref=e211]: "The Kelley Blue Book® Instant Cash Offer is:"
+                - list [ref=e213]:
+                  - listitem [ref=e214]: A fixed offer applied toward your next car purchase or used to sell your current car to a Participating Dealer (pending inspection)
+                - list [ref=e216]:
+                  - listitem [ref=e217]: Valid for 7 days
+                - list [ref=e219]:
+                  - listitem [ref=e220]: No need to negotiate because each offer is a fixed amount
+                - list [ref=e222]:
+                  - listitem [ref=e223]: Based on specific details related to the condition and features of your car, like installed options, dents, mechanical issues, and local market demand
+                - generic [ref=e225]: "The Kelley Blue Book® Trade-In Value is:"
+                - list [ref=e227]:
+                  - listitem [ref=e228]: An estimated trade-in value used toward the purchase of another car only
+                - list [ref=e230]:
+                  - listitem [ref=e231]: Updated weekly
+                - list [ref=e233]:
+                  - listitem [ref=e234]: Applied to similar cars of the same year, make, model, style and general condition
+                - list [ref=e236]:
+                  - listitem [ref=e237]: A useful tool for negotiating
+                - list [ref=e239]:
+                  - listitem [ref=e240]: The general value Kelley Blue Book estimates consumers can expect to negotiate this week based on the style, condition, mileage and options of the vehicle when they trade it in to a dealer. However, every dealer is different and values are not guaranteed
+                - generic [ref=e242]: How much does it cost to receive an Instant Cash Offer?
+                - generic [ref=e244]: It's free! There is no fee to obtain or redeem the Offer.
+                - generic [ref=e246]: Do I have to purchase a car with my Instant Cash Offer?
+                - generic [ref=e248]: No. You can walk away with a check in hand or use the Offer towards the purchase of another vehicle.
+                - generic [ref=e250]: How long is my Instant Cash Offer valid for?
+                - generic [ref=e252]: Your Instant Cash Offer is valid for 7 days. After that time, you can resubmit your request, but your Offer amount may change.
+                - generic [ref=e254]: How long do I have to accept my Offer after inspection?
+                - generic [ref=e256]: You'll have 1 day after inspection to redeem your Instant Cash Offer. If your car's condition changes or you add more than 50 miles from the time of inspection, your Offer may be recalculated.
+                - generic [ref=e258]: How long will it take to receive my Instant Cash Offer?
+                - generic [ref=e260]: You will typically receive an Offer within minutes. In some cases, it may take longer, such as during periods of heavy volume. The Instant Cash Offer program is not available for all makes and models, so if your vehicle falls into one of the unavailable categories, you will not receive an Offer.
+                - generic [ref=e262]: What if the Participating Dealer I go to won't match the amount on my Instant Cash Offer?
+                - generic [ref=e264]: Participating Dealers are required to honor your Instant Cash Offer, provided the information and condition you provided when creating your Offer are confirmed to be accurate by the Participating Dealer. If the information is not correct, the Participating Dealer can update the information using the same online tool you used to generate the Instant Cash Offer for your car, and the update may result in a modified Offer amount. So, the more details you enter about the condition of your car, the more accurate your Offer will be.
+                - generic [ref=e266]: Why do offers fall out of Trade-in Value Range?
+                - generic [ref=e268]: Most offers do fall within range. If they fall out of range, reasons include, but are not limited to, market volatility, rapid changes to the market, mechanical issues, excessive damage, reported issues, vehicle modifications, modified suspension, or the vehicle's specific condition.
+            - generic [ref=e271]:
+              - generic [ref=e272] [cursor=pointer]:
+                - img [ref=e275]
+                - generic [ref=e279]: My Car
+              - generic:
+                - generic [ref=e281]: My car isn't in perfect condition. Can I still get an Instant Cash Offer?
+                - generic [ref=e283]: Yes, if your car is not in an otherwise excluded category.
+                - generic [ref=e285]: What makes a car ineligible for an Offer?
+                - generic [ref=e287]: There are a variety of reasons why cars may not be eligible. Some possible reasons include, but are not limited to, title issues (salvage, grey market, taxis or limousines), market volatility, lack of market data, unresolved recalls, low value due to age or condition, vehicle modifications, or if the vehicle has been at an auction within the last 45 days.
+                - generic [ref=e289]: Can I sell my car if it's financed or leased?
+                - generic [ref=e291]: Yes. The Participating Dealer will process the necessary paperwork for you to pay off your vehicle and pay any related fees. Any remaining equity is yours to cash in or use toward the purchase of another vehicle. If your car is financed, bring your lienholder information. If your car is leased, check with your leasing company to find out what paperwork they require.
+                - generic [ref=e293]: How will my car's condition be verified?
+                - generic [ref=e295]: When you present your Instant Cash Offer to the Participating Dealer, the dealer will conduct a visual inspection of the interior and exterior, then may test drive the vehicle to confirm its mechanical condition. If the inspection report doesn't match your online assessment of your car's condition, the Offer may be raised or lowered based on the dealer's inspection report.
+                - generic [ref=e297]: Where can I find the Vehicle Identification Number (VIN)?
+                - list [ref=e299]:
+                  - listitem [ref=e300]: The VIN is on the driver's side of the dashboard by the window or on the driver's side doorjamb. It is also listed on your auto insurance card and on your state vehicle registration form.
+                - list [ref=e302]:
+                  - listitem [ref=e303]: The letters 'I', 'O' and 'Q' never appear in a VIN.
+                - list [ref=e305]:
+                  - listitem [ref=e306]: The VIN must be exactly 17 characters in length.
+                - list [ref=e308]:
+                  - listitem [ref=e309]: A VIN is assigned to each car by the manufacturer when the car is built. Each car manufactured after 1980 has a unique VIN.
+            - generic [ref=e312]:
+              - generic [ref=e313] [cursor=pointer]:
+                - img [ref=e316]
+                - generic [ref=e320]: Dropping Off My Car
+              - generic:
+                - generic [ref=e322]: Where do I take my car to redeem my Instant Cash Offer?
+                - generic [ref=e324]: Take your car to a Participating Dealer to verify its condition and redeem your Instant Cash Offer. We'll provide you with a list of Participating Dealers, and you're free to choose which to visit.
+                - generic [ref=e326]: How far away will the dealer be?
+                - generic [ref=e328]: We'll do our best to identify Participating Dealers in your metro area.
+                - generic [ref=e330]: What information should I bring when I drop off my car?
+                - generic [ref=e332]: "To finalize the sale, bring the following information to a Participating Dealer:"
+                - list [ref=e334]:
+                  - listitem [ref=e335]: Your Instant Cash Offer certificate
+                - list [ref=e337]:
+                  - listitem [ref=e338]: Your vehicle title. If you don't have a title because your car is financed, bring your lienholder information. If your car is leased, check with your leasing company to find out what paperwork they require.
+                - list [ref=e340]:
+                  - listitem [ref=e341]: Your vehicle registration
+                - list [ref=e343]:
+                  - listitem [ref=e344]: A valid driver's license or other government photo ID
+                - list [ref=e346]:
+                  - listitem [ref=e347]: All keys, keyless remotes and manuals
+                - list [ref=e349]:
+                  - listitem [ref=e350]: Service and repair records
+            - generic [ref=e353]:
+              - generic [ref=e354] [cursor=pointer]:
+                - img [ref=e357]
+                - generic [ref=e361]: Contact Us
+              - generic:
+                - generic [ref=e363]: How do I contact Kelley Blue Book® about my offer?
+                - generic [ref=e365]:
+                  - text: If you have more questions, please email
+                  - link "Customer Support" [ref=e366] [cursor=pointer]:
+                    - /url: mailto:instantcashoffer@kbb.com
+                  - text: anytime. You can also contact us at
+                  - link "(866) 559-5268" [ref=e367] [cursor=pointer]:
+                    - /url: tel:866-559-5268
+                  - text: ", Monday through Friday from 8 a.m. to 8 p.m. or Saturday from 9 a.m. to 6 p.m. eastern time."
+          - button "Start My Offer" [ref=e370] [cursor=pointer]
+      - generic [ref=e376]:
+        - generic [ref=e379]:
+          - heading "How Can We Help?" [level=2] [ref=e380]
+          - generic [ref=e381]: "Mon - Fri: 8 a.m. - 8 p.m. ET, Sat: 9 a.m. - 6 p.m. ET"
+          - generic [ref=e382]:
+            - generic [ref=e383]:
+              - img [ref=e386]
+              - link "(855) 269-2886" [ref=e389] [cursor=pointer]:
+                - /url: tel:(855) 269-2886
+            - generic [ref=e390]:
+              - img [ref=e393]
+              - link "InstantCashOffer@KBB.com" [ref=e398] [cursor=pointer]:
+                - /url: mailto:InstantCashOffer@KBB.com
+            - generic [ref=e399]:
+              - img [ref=e402]
+              - link "Frequently Asked Questions" [ref=e406] [cursor=pointer]:
+                - /url: ""
+        - generic [ref=e410]:
+          - text: "*Not all vehicles are eligible for an Instant Cash Offer. The Offer may be less than the Kelley Blue Book® Trade-In Value or Range. Kelley Blue Book does not redeem Offers, purchase vehicles or own/operate Participating Dealers. Dealer inspection required. If the info you provide about the vehicle differs from the dealer inspection, the Offer amount may be decreased. Kelley Blue Book and its affiliates are not responsible for Offer adjustments or if a Participating Dealer won’t accept your vehicle. Dealers pay a fee to participate in the Kelley Blue Book Instant Cash Offer program."
+          - link "Program Terms and Conditions" [ref=e411] [cursor=pointer]:
+            - /url: https://www.kbb.com/company/terms-of-service/#termsAndConditions
+          - text: apply.
+  - generic:
+    - img:
+      - generic:
+        - generic "close carousel"
+```
