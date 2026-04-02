@@ -1,7 +1,7 @@
 import { test, expect } from '../../fixtures/testFixtures.js';
 import { loadJsonData } from '../../utils/data.util.js';
 
-const vehicleData = loadJsonData('./test-data/happyCaseData.json');
+const vehicleData = loadJsonData('./test-data/happy/happyCaseData.json');
 
 /**
  * Happy Path Test Suite - Instant Cash Offer
