@@ -1,0 +1,224 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - banner [ref=e7]:
+        - generic [ref=e8]:
+          - link [ref=e10] [cursor=pointer]:
+            - /url: /
+            - img [ref=e11]
+            - img [ref=e30]
+          - navigation [ref=e45]:
+            - button "Accessible Menu - Main" [ref=e46] [cursor=pointer]
+            - generic [ref=e47]:
+              - link "Car Values" [ref=e48] [cursor=pointer]:
+                - /url: /car-values/
+              - list:
+                - listitem:
+                  - link "Price New/Used":
+                    - /url: /car-prices/
+                - listitem:
+                  - link "My Car's Value":
+                    - /url: /whats-my-car-worth/
+                - listitem:
+                  - link "Instant Cash Offer":
+                    - /url: /instant-cash-offer/?Lp=73111D1C-71E5-4563-8EED-03932B322D6C&OfferCode=B&zip=[zipcode]&LNX=TIMKBBGNAVCV
+            - generic [ref=e49]:
+              - link "Cars for Sale" [ref=e50] [cursor=pointer]:
+                - /url: /cars-for-sale/all
+              - list:
+                - listitem:
+                  - link "Cars for Sale":
+                    - /url: /cars-for-sale/all
+                - listitem:
+                  - link "Free Dealer Price Quote":
+                    - /url: /free-dealer-price-quote/
+                - listitem:
+                  - link "Vehicle History Report":
+                    - /url: /vehicle-history-report/
+                - listitem:
+                  - link "Find Local Dealers":
+                    - /url: /dealers/
+            - generic [ref=e51]:
+              - link "Private Seller Exchange" [ref=e52] [cursor=pointer]:
+                - /url: /cars-for-sale/all/by-owner
+              - list:
+                - listitem:
+                  - link "Private Seller Cars":
+                    - /url: /cars-for-sale/all/by-owner
+                - listitem:
+                  - link "Sell Your Car":
+                    - /url: /sell-your-car/
+            - generic [ref=e53]:
+              - link "Shop & Buy" [ref=e54] [cursor=pointer]:
+                - /url: /buying-shopping/
+              - list:
+                - listitem:
+                  - link "Best Cars":
+                    - /url: /cars/
+                - listitem:
+                  - link "Dealer Reviews":
+                    - /url: /dealers/reviews/
+                - listitem:
+                  - link "KBB Expert Reviews":
+                    - /url: /car-reviews/
+                - listitem:
+                  - link "Electric Vehicle Guide":
+                    - /url: /electric-guide/
+                - listitem:
+                  - link "KBB Awards":
+                    - /url: /awards/
+                - listitem:
+                  - link "Latest Car News":
+                    - /url: /car-news/
+                - listitem:
+                  - link "Shopping & Buying":
+                    - /url: /buying-shopping/
+            - generic [ref=e55]:
+              - link "Research Tools" [ref=e56] [cursor=pointer]:
+                - /url: /car-research/
+              - list:
+                - listitem:
+                  - link "Car Research":
+                    - /url: /car-research/
+                - listitem:
+                  - link "Browse Incentives":
+                    - /url: /best-cars/top-10-best-car-deals/
+                - listitem:
+                  - link "Car Loan Calculator":
+                    - /url: /auto-loan-calculator/
+                - listitem:
+                  - link "Car Finder":
+                    - /url: /car-finder/
+                - listitem:
+                  - link "Compare Cars":
+                    - /url: /compare-cars/
+                - listitem:
+                  - link "Car Loans":
+                    - /url: /car-finance/
+                - listitem:
+                  - link "Insurance":
+                    - /url: /camp/root-insurance/
+                - listitem:
+                  - link "Check My Credit":
+                    - /url: /credit-score/
+                - listitem:
+                  - link "Extended Warranty":
+                    - /url: /extended-auto-warranty/
+                - listitem:
+                  - link "Vehicle History Report":
+                    - /url: /vehicle-history-report/
+            - generic [ref=e57]:
+              - link "Car Repair" [ref=e58] [cursor=pointer]:
+                - /url: /auto-repair/
+              - list:
+                - listitem:
+                  - link "Auto Repair Prices":
+                    - /url: /auto-repair/
+                - listitem:
+                  - link "Car Recalls":
+                    - /url: /recall/
+                - listitem:
+                  - link "Maintenance Pricing":
+                    - /url: /maintenance-schedules/
+                - listitem:
+                  - link "Find an Auto Shop":
+                    - /url: /service-centers/
+                - listitem:
+                  - link "Service Advisor":
+                    - /url: /service-repair-guide/
+                - listitem:
+                  - link "OBD-II Codes":
+                    - /url: /obd-ii/on-board-diagnostics-guide/
+          - separator [ref=e59]
+          - separator [ref=e60]
+          - button [disabled] [ref=e62]
+      - img [ref=e67]
+      - contentinfo [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - link "FAQ" [ref=e74] [cursor=pointer]:
+              - /url: /faq/new-cars/
+            - generic [ref=e75]: "|"
+            - link "Contact Us" [ref=e76] [cursor=pointer]:
+              - /url: /contact-us/
+            - generic [ref=e77]: "|"
+            - link "Privacy Notice" [ref=e78] [cursor=pointer]:
+              - /url: undefined
+            - generic [ref=e79]: "|"
+            - link "Do Not Sell or Share My Personal Information" [ref=e80] [cursor=pointer]:
+              - /url: "javascript:throw new Error('React has blocked a javascript: URL as a security precaution.')"
+            - generic [ref=e81]: "|"
+            - link "Limit the Use of My Sensitive Personal Information" [ref=e82] [cursor=pointer]:
+              - /url: "javascript:throw new Error('React has blocked a javascript: URL as a security precaution.')"
+            - generic [ref=e83]: "|"
+            - link "Manage Cookies" [ref=e84] [cursor=pointer]:
+              - /url: undefined
+            - generic [ref=e85]: "|"
+            - link "About Us" [ref=e86] [cursor=pointer]:
+              - /url: /company/about-us/
+            - generic [ref=e87]: "|"
+            - link "Careers" [ref=e88] [cursor=pointer]:
+              - /url: https://jobs.coxenterprises.com/en/learn-about-us/businesses/cox-automotive/kelley-blue-book/
+            - generic [ref=e89]: "|"
+            - link "Corporate" [ref=e90] [cursor=pointer]:
+              - /url: https://www.coxautoinc.com/
+            - generic [ref=e91]: "|"
+            - link "Marketing and Advertising Solutions" [ref=e92] [cursor=pointer]:
+              - /url: https://b2b.kbb.com/
+            - generic [ref=e93]: "|"
+            - link "Media" [ref=e94] [cursor=pointer]:
+              - /url: https://mediaroom.kbb.com/
+            - generic [ref=e95]: "|"
+            - link "Site Map" [ref=e96] [cursor=pointer]:
+              - /url: /sitemap/
+            - generic [ref=e97]: "|"
+            - link "KBB Brazil" [ref=e98] [cursor=pointer]:
+              - /url: https://www.kbb.com.br/
+            - generic [ref=e99]: "|"
+            - link "KBB Canada" [ref=e100] [cursor=pointer]:
+              - /url: https://www.kbb.ca/?utm_source=kbbus&utm_medium=link&utm_campaign=footer
+          - generic [ref=e101]:
+            - generic [ref=e102]:
+              - link "Facebook Icon" [ref=e103] [cursor=pointer]:
+                - /url: //www.facebook.com/kbb
+                - img "Facebook" [ref=e104]
+              - link "X Icon" [ref=e106] [cursor=pointer]:
+                - /url: //x.com/kelleybluebook
+                - img "X" [ref=e107]
+              - link "RSS Icon" [ref=e109] [cursor=pointer]:
+                - /url: /feed/
+                - img "RSS" [ref=e110]
+              - link "LinkedIn Icon" [ref=e115] [cursor=pointer]:
+                - /url: //www.linkedin.com/company/kelley-blue-book
+                - img "LinkedIn" [ref=e116]
+              - link "YouTube Icon" [ref=e121] [cursor=pointer]:
+                - /url: //www.youtube.com/kbb
+                - img "YouTube" [ref=e122]
+              - link "Roku Icon" [ref=e125] [cursor=pointer]:
+                - /url: //channelstore.roku.com/details/69334/kelley-blue-book-tv
+                - img [ref=e126]
+            - generic [ref=e132]:
+              - generic [ref=e133]: © 1995-2026 Kelley Blue Book Co.®, Inc. All rights reserved.
+              - generic [ref=e134]:
+                - link "Copyrights & Trademarks" [ref=e135] [cursor=pointer]:
+                  - /url: /company/copyrights-and-trademarks/
+                - generic [ref=e136]: "|"
+                - generic [ref=e137]: Vehicle Photos © Evox Images
+                - generic [ref=e138]: "|"
+                - link "Terms of Service" [ref=e139] [cursor=pointer]:
+                  - /url: /company/terms-of-service/
+                - generic [ref=e140]: "|"
+                - link "Linking Policy" [ref=e141] [cursor=pointer]:
+                  - /url: /company/linking-policy/
+                - generic [ref=e142]: "|"
+                - link "Accessibility Statement" [ref=e143] [cursor=pointer]:
+                  - /url: /legal/accessibility-statement/
+    - img [ref=e146]
+  - generic:
+    - img:
+      - generic:
+        - generic "close carousel"
+```

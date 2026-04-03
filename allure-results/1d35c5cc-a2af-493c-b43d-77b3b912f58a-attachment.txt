@@ -1,0 +1,16 @@
+[2026-04-03T11:31:07.608Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-03T11:31:14.982Z] [INFO] Click element
+[2026-04-03T11:31:15.463Z] [INFO] Fill element: HERS
+[2026-04-03T11:31:16.608Z] [INFO] Select dropdown option: CA
+[2026-04-03T11:31:16.742Z] [INFO] Click element
+[2026-04-03T11:31:16.959Z] [INFO] Fill element: 120000
+[2026-04-03T11:31:20.097Z] [INFO] Click element
+[2026-04-03T11:31:21.363Z] [INFO] Click element
+[2026-04-03T11:31:23.592Z] [INFO] Click element
+[2026-04-03T11:31:23.868Z] [INFO] Click element
+[2026-04-03T11:31:27.032Z] [INFO] Click element
+[2026-04-03T11:31:27.555Z] [INFO] Click element
+[2026-04-03T11:31:27.939Z] [INFO] Upload file: ./test-data/images/Valid Front Image.png
+[2026-04-03T11:31:32.072Z] [INFO] Upload file: ./test-data/images/Valid Rear Image.jpg
+[2026-04-03T11:31:32.168Z] [INFO] Upload file: ./test-data/images/Valid Driver's Side Image.jpg
+[2026-04-03T11:31:32.244Z] [INFO] Upload file: ./test-data/images/Valid Passenger's Side Image.jpg

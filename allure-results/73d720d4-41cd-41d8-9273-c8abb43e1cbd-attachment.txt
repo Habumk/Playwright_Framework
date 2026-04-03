@@ -1,0 +1,6 @@
+[2026-04-03T10:41:38.081Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-03T10:41:46.124Z] [INFO] Fill element: 5UXZV4C51D0E10627
+[2026-04-03T10:41:46.483Z] [INFO] Click element
+[2026-04-03T10:41:48.480Z] [INFO] Click element
+[2026-04-03T10:41:48.683Z] [INFO] [ASSERT] Visible
+[2026-04-03T10:41:49.626Z] [INFO] [ASSERT] Contain Text → expected: The entered mileage is higher than expected. Please confirm before continuing.

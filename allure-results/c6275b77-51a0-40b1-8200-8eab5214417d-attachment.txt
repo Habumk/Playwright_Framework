@@ -1,0 +1,8 @@
+[2026-04-03T11:24:24.415Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-03T11:24:32.060Z] [INFO] Click element
+[2026-04-03T11:24:32.563Z] [INFO] [ASSERT] Hidden
+[2026-04-03T11:24:32.644Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:24:32.812Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:24:32.856Z] [INFO] [ASSERT] Contain Text → expected: Enter Year Make and Model
+[2026-04-03T11:24:32.896Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:24:32.930Z] [INFO] [ASSERT] Contain Text → expected: Ex: 2019 Honda Accord EX-L Sedan 4D

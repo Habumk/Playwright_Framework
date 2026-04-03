@@ -1,0 +1,21 @@
+[2026-04-03T11:12:43.971Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-03T11:12:52.551Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:52.704Z] [INFO] [ASSERT] Contain Text → expected: Turn Your Vehicle Into Cash the Easy Way
+[2026-04-03T11:12:52.757Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:52.796Z] [INFO] [ASSERT] Contain Text → expected: Your no-obligation Offer is minutes away.
+[2026-04-03T11:12:52.848Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:52.908Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:52.964Z] [INFO] [ASSERT] Contain Text → expected: We’ll Make You an Offer
+[2026-04-03T11:12:53.050Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:53.088Z] [INFO] [ASSERT] Contain Text → expected: With your free, no-obligation Offer you’ll know exactly what you’ll get for your vehicle.
+[2026-04-03T11:12:53.150Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:53.191Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:53.235Z] [INFO] [ASSERT] Contain Text → expected: Bring in Your Car and Offer
+[2026-04-03T11:12:53.278Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:53.329Z] [INFO] [ASSERT] Contain Text → expected: They’ll verify the Offer using the same questions you answered at home.
+[2026-04-03T11:12:53.365Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:53.404Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:53.443Z] [INFO] [ASSERT] Contain Text → expected: Decide to Get Paid or Trade
+[2026-04-03T11:12:53.475Z] [INFO] [ASSERT] Visible
+[2026-04-03T11:12:53.510Z] [INFO] [ASSERT] Contain Text → expected: If you’re looking for that next car or just need the cash, your Offer is the same either way.
+[2026-04-03T11:12:53.560Z] [INFO] [ASSERT] Visible

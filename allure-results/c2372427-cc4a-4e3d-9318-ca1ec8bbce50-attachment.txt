@@ -1,0 +1,15 @@
+[2026-04-03T10:54:13.273Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-03T10:54:20.810Z] [INFO] [ASSERT] Visible
+[2026-04-03T10:54:20.923Z] [INFO] [ASSERT] Visible
+[2026-04-03T10:54:20.962Z] [INFO] [ASSERT] Contain Text → expected: How Can We Help?
+[2026-04-03T10:54:20.999Z] [INFO] [ASSERT] Visible
+[2026-04-03T10:54:21.031Z] [INFO] [ASSERT] Visible
+[2026-04-03T10:54:21.062Z] [INFO] [ASSERT] Contain Text → expected: (855) 269-2886
+[2026-04-03T10:54:21.094Z] [INFO] [ASSERT] Visible
+[2026-04-03T10:54:21.123Z] [INFO] [ASSERT] Contain Text → expected: InstantCashOffer@KBB.com
+[2026-04-03T10:54:21.150Z] [INFO] [ASSERT] Visible
+[2026-04-03T10:54:21.175Z] [INFO] [ASSERT] Contain Text → expected: Frequently Asked Questions
+[2026-04-03T10:54:21.203Z] [INFO] [ASSERT] Visible
+[2026-04-03T10:54:21.229Z] [INFO] [ASSERT] Contain Text → expected: *Not all vehicles are eligible for an Instant Cash Offer.
+[2026-04-03T10:54:21.253Z] [INFO] [ASSERT] Visible
+[2026-04-03T10:54:21.283Z] [INFO] [ASSERT] Contain Text → expected: Program Terms and Conditions
