@@ -1,4 +1,0 @@
-[2026-04-02T04:06:39.003Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
-[2026-04-02T04:06:48.595Z] [INFO] Click element
-[2026-04-02T04:06:49.844Z] [INFO] Select dropdown option: CA
-[2026-04-02T04:06:50.017Z] [INFO] Click element

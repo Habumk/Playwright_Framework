@@ -1,5 +1,0 @@
-[2026-04-03T11:07:38.946Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
-[2026-04-03T11:07:47.400Z] [INFO] Click element
-[2026-04-03T11:07:47.939Z] [INFO] Type element: vuhoangha@gmail.com
-[2026-04-03T11:07:50.019Z] [INFO] Click element
-[2026-04-03T11:07:50.154Z] [INFO] [ASSERT] Visible
