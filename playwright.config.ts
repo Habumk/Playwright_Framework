@@ -1,4 +1,15 @@
 import { defineConfig, devices } from '@playwright/test';
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+const resultsDir = path.join(__dirname, 'allure-results');
+if (fs.existsSync(resultsDir)) {
+  fs.rmSync(resultsDir, { recursive: true, force: true });
+}
 
 /**
  * Read environment variables from file.
