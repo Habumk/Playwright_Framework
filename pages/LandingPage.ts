@@ -174,17 +174,17 @@ export class LandingPage extends BasePage {
 
     // ===== HAVE EXISTING OFFER SECTION =====
     this.haveExistingOfferLocators = {
-      haveExistingOfferHeading1: page.getByRole('heading', { name: /Quick check! Enter your email to access your Offer./i }),
-      haveExistingOfferHeading2: page.getByRole('heading', { name: /A verification code was sent to your email./i }),
-      haveExistingOfferSubheading1: page.getByText(/Enter your email address and we'll send you a code to access your offer./i),
+      haveExistingOfferHeading1: page.getByRole('heading', { name: /Quick check! Enter email to access your Offer/i }),
+      haveExistingOfferHeading2: page.getByRole('heading', { name: /A verification code was sent to your email/i }),
+      haveExistingOfferSubheading1: page.getByText(/Enter your email address and/i),
       haveExistingOfferSubheading2: page.getByText(/We.ve sent a code to/i),
-      emailInput: page.locator("#email"),
-      verificationCodeInput: page.locator("#code"),
+      emailInput: page.locator('input[class="peer input-text-box__input input-text-box__input--default"][type="email"]'),
+      verificationCodeInput: page.locator('input[class="peer input-text-box__input input-text-box__input--default"][type="text"]'),
       sendCodeButton: page.getByRole('button', { name: /Send Code/i }),
       accessMyOfferButton: page.getByRole('button', { name: /Access My Offer/i }),
-      resendCodeButton: page.getByRole('button', { name: /Resend Code/i }),
+      resendCodeButton: page.getByRole('link', { name: /Resend Code/i }),
       didntReceiveEmailText: page.getByText(/Didn't receive the email\?/i),
-      startANewOfferButton: page.getByRole('button', { name: /Start a New Offer/i })
+      startANewOfferButton: page.getByRole('link', { name: /Start a New Offer/i })
     };
 
     this.haveExistingOfferInputPlaceholders = {
@@ -329,16 +329,23 @@ export class LandingPage extends BasePage {
     const flow1 = sectionData._flow1;
     const flow2 = sectionData._flow2;
 
-    // ===== HANDLE FLOW (TRIGGER) =====
-    if (flow1?.trigger) {
-      await this.handleTrigger(flow1, allLocators);
-    }
-    if (flow2?.trigger) {
-      await this.handleTrigger(flow2, allLocators);
-    }
+
     // ===== ASSERT =====
     for (const key in sectionData) {
-      if (key.startsWith('_')) continue;
+      if (key.startsWith('_flow1')) {
+        // ===== HANDLE FLOW (TRIGGER) =====
+        if (flow1?.trigger) {
+          await this.handleTrigger(flow1, allLocators);
+        }
+        continue;
+      }
+
+      if (key.startsWith('_flow2')) {
+        if (flow2?.trigger) {
+          await this.handleTrigger(flow2, allLocators);
+        }
+        continue;
+      }
       const config = sectionData[key];
       const locator = allLocators[key];
 
