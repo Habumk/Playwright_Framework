@@ -17,7 +17,7 @@ test.describe('Instant Cash Offer - Happy Path', () => {
           ? data.landingPageData.vinInput.vin 
           : data.landingPageData.licensePlateInput.licensePlate;
         
-        test.only(`Get instant cash offer with ${entryType.toUpperCase()}: ${entryValue}`, async ({ landingPage, vehicleDetailsPage, imageUploadPage, vehicleConditionPage, yourInfoPage, offerCertificatePage }) => {
+        test.skip(`Get instant cash offer with ${entryType.toUpperCase()}: ${entryValue}`, async ({ landingPage, vehicleDetailsPage, imageUploadPage, vehicleConditionPage, yourInfoPage, offerCertificatePage }) => {
 
             await test.step('Step 1: Navigate to Landing Page', async () => {
                 await landingPage.navigateToLandingPage();

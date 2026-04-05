@@ -15,7 +15,7 @@ test.describe('KBB Landing Page - Validation Tests', () => {
     // ===== LOOP ALL TEST CASES =====
     validationData.validationTests.forEach((testCase: any) => {
 
-        test.skip(`Validate: ${testCase.name}`, async ({ page }) => {
+        test.only(`Validate: ${testCase.name}`, async ({ page }) => {
 
             // ===== ALLURE METADATA =====
             label('feature', 'Validation');
