@@ -1,11 +1,9 @@
 [
   {
     "landingPageData": {
-      "entryType": "vinTab",
       "vinInput": {
         "vin": "5UXZV4C51D0E10627"
       },
-      "licensePlateInput": null,
       "mileage": "100000"
     },
     "vehicleDetailsData": {
@@ -61,8 +59,6 @@
   },
   {
     "landingPageData": {
-      "entryType": "licensePlateTab",
-      "vinInput": null,
       "licensePlateInput": {
         "licensePlate": "HERS",
         "state": "CA"

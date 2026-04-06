@@ -1,3 +1,4 @@
+import { allColors } from 'winston/lib/winston/config/index.js';
 import { BasePage } from './BasePage.js';
 import { Locator, Page } from '@playwright/test';
 
@@ -255,31 +256,27 @@ export class LandingPage extends BasePage {
    * Handles both VIN and License Plate flows depending on data provided
    */
   async completeLandingEntry(data: {
-    entryType: DynamicEntryTabs;
     vinInput?: { vin: string };
     licensePlateInput?: { licensePlate: string; state: string };
     mileage: string;
   }) {
-    // Step 1: Select entry type tab and fill corresponding field
-    switch (data.entryType) {
-      case 'vinTab':
-        if (!data.vinInput?.vin) {
-          throw new Error('entryType=vin but vinInput.vin is missing');
-        }
-        await this.selectDynamicEntryTab('vinTab');
-        await this.fill(this.dynamicInputLocators.vinInput, data.vinInput.vin);
-        await this.click(this.submitButtons.startMyOffer);
-        break;
+    if (data.vinInput) {
+      if (!data.vinInput?.vin) {
+        throw new Error('Entry with vinInput but vinInput.vin is missing')
+      }
+      await this.selectDynamicEntryTab('vinTab');
+      await this.fill(this.dynamicInputLocators.vinInput, data.vinInput.vin);
+      await this.click(this.submitButtons.startMyOffer);
+    }
 
-      case 'licensePlateTab':
-        if (!data.licensePlateInput?.licensePlate || !data.licensePlateInput?.state) {
-          throw new Error('entryType=licensePlate but licensePlateInput.licensePlate or state is missing');
-        }
-        await this.selectDynamicEntryTab('licensePlateTab');
-        await this.fill(this.dynamicInputLocators.licensePlateInput, data.licensePlateInput.licensePlate);
-        await this.selectDropdownOption(this.dynamicInputLocators.stateInput, data.licensePlateInput.state);
-        await this.click(this.submitButtons.startMyOffer);
-        break;
+    if (data.licensePlateInput) {
+      if (!data.licensePlateInput?.licensePlate) {
+        throw new Error('Entry with licensePlateInput but licensePlateInput.licensePlate is missing')
+      }
+      await this.selectDynamicEntryTab('licensePlateTab');
+      await this.fill(this.dynamicInputLocators.licensePlateInput, data.licensePlateInput.licensePlate);
+      await this.selectDropdownOption(this.dynamicInputLocators.stateInput, data.licensePlateInput.state);
+      await this.click(this.submitButtons.startMyOffer);
     }
 
     // Step 2: Fill mileage
@@ -466,7 +463,7 @@ export class LandingPage extends BasePage {
 
     // ===== ASSERT =====
     if (data.shouldPass) {
-      // tuỳ flow → ví dụ check sang mileage hoặc next step
+      // depends on flows
       return;
     }
 
