@@ -1,0 +1,30 @@
+[2026-04-06T07:56:14.436Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
+[2026-04-06T07:56:26.056Z] [INFO] Click element
+[2026-04-06T07:56:26.335Z] [INFO] Fill element: 5UXZV4C51D0E10627
+[2026-04-06T07:56:26.500Z] [INFO] Click element
+[2026-04-06T07:56:26.797Z] [INFO] Fill element: 100000
+[2026-04-06T07:56:28.378Z] [INFO] Click element
+[2026-04-06T07:56:34.747Z] [INFO] Click element
+[2026-04-06T07:56:35.145Z] [INFO] Click element
+[2026-04-06T07:56:35.522Z] [INFO] Click element
+[2026-04-06T07:56:35.786Z] [INFO] Upload file: ./test-data/images/Valid Front Image.png
+[2026-04-06T07:56:39.378Z] [INFO] Upload file: ./test-data/images/Valid Rear Image.jpg
+[2026-04-06T07:56:39.474Z] [INFO] Upload file: ./test-data/images/Valid Driver's Side Image.jpg
+[2026-04-06T07:56:39.564Z] [INFO] Upload file: ./test-data/images/Valid Passenger's Side Image.jpg
+[2026-04-06T07:56:39.652Z] [INFO] Upload file: ./test-data/images/Valid Dashboard Image.jpg
+[2026-04-06T07:56:39.740Z] [INFO] Upload file: ./test-data/images/Valid Seating Image.jpg
+[2026-04-06T07:56:43.762Z] [INFO] Click element
+[2026-04-06T07:56:44.015Z] [INFO] Click element
+[2026-04-06T07:56:47.846Z] [INFO] Fill element: 2
+[2026-04-06T07:56:48.171Z] [INFO] Click element
+[2026-04-06T07:56:48.346Z] [INFO] Click element
+[2026-04-06T07:56:48.575Z] [INFO] Click element
+[2026-04-06T07:56:48.808Z] [INFO] Click element
+[2026-04-06T07:56:49.156Z] [INFO] Click element
+[2026-04-06T07:56:49.515Z] [INFO] Fill element: tuan
+[2026-04-06T07:56:52.835Z] [INFO] Fill element: doan
+[2026-04-06T07:56:53.168Z] [INFO] Fill element: tuan.doan1@coxautoinc.com
+[2026-04-06T07:56:53.504Z] [INFO] Fill element: 4042349238
+[2026-04-06T07:56:53.870Z] [INFO] Fill element: 99789
+[2026-04-06T07:56:54.304Z] [INFO] Check element
+[2026-04-06T07:56:54.731Z] [INFO] Click element

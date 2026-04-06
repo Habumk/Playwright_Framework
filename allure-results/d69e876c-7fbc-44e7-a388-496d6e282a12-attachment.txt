@@ -1,5 +1,0 @@
-[2026-04-03T13:17:53.683Z] [INFO] Navigate to: /instant-cash-offer/W/63261673/43A6F9B8-DB6C-48C0-A360-F658B2176E3E/
-[2026-04-03T13:18:01.402Z] [INFO] Click element
-[2026-04-03T13:18:02.395Z] [INFO] Click element
-[2026-04-03T13:18:02.685Z] [INFO] [ASSERT] Visible
-[2026-04-03T13:18:02.770Z] [INFO] [ASSERT] Contain Text → expected: Based on information provided, this vehicle is ineligible for an Offer.

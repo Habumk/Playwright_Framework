@@ -12,12 +12,12 @@ test.describe('Instant Cash Offer - Happy Path', () => {
 
     vehicleData.forEach((data: any) => {
         // Determine entry type and create test label
-        const entryType = data.landingPageData.entryType;
-        const entryValue = entryType === 'vinTab' 
+        const entryType = data.landingPageData.vinInput ? "VIN" : "License Plate"
+        const entryValue = data.landingPageData.vinInput 
           ? data.landingPageData.vinInput.vin 
           : data.landingPageData.licensePlateInput.licensePlate;
         
-        test.skip(`Get instant cash offer with ${entryType.toUpperCase()}: ${entryValue}`, async ({ landingPage, vehicleDetailsPage, imageUploadPage, vehicleConditionPage, yourInfoPage, offerCertificatePage }) => {
+        test.only(`Get instant cash offer with ${entryType.toUpperCase()}: ${entryValue}`, async ({ landingPage, vehicleDetailsPage, imageUploadPage, vehicleConditionPage, yourInfoPage, offerCertificatePage }) => {
 
             await test.step('Step 1: Navigate to Landing Page', async () => {
                 await landingPage.navigateToLandingPage();
