@@ -1,0 +1,33 @@
+{
+  "Color": {
+    "options": [
+      { "name": "Beige" },
+      { "name": "Black" },
+      { "name": "Blue" },
+      { "name": "Brown" },
+      { "name": "Burgundy" },
+      { "name": "Gold" },
+      { "name": "Gray" },
+      { "name": "Green" },
+      { "name": "Orange" },
+      { "name": "Pink" },
+      { "name": "Purple" },
+      { "name": "Red" },
+      { "name": "Silver" },
+      { "name": "White" },
+      { "name": "Yellow" }
+    ]
+  },
+  "KeysQuestion": {
+    "options": [
+      { "name": "Yes" },
+      { "name": "No" }
+    ]
+  },
+  "ModificationQuestion": {
+    "options": [
+      { "name": "Yes" },
+      { "name": "No" }
+    ]
+  }
+}

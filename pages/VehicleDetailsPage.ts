@@ -1,5 +1,6 @@
 import { BasePage } from './BasePage.js';
 import { Locator, Page } from '@playwright/test';
+import LocatorData from "../test-data/locators/vehicleDetails.json" with {type: 'json'}
 
 // ============ TYPES ============
 // Hero Section
@@ -124,38 +125,11 @@ export class VehicleDetailsPage extends BasePage {
   private readonly exhaustLocators: Record<ExhaustModification, Locator>;
 
   // Happy path locators
-  private readonly colors: Record<Color, Locator>;
   private readonly nextButton: Locator;
-
-  // Question buttons - Keys question
-  private readonly keysQuestionOptions: Record<keysQuestionOption, Locator>;
-
-  // Question buttons - Modifications question
-  private readonly modificationsQuestionOptions: Record<modificationsQuestionOption, Locator>;
 
   constructor(page: Page) {
     super(page);
 
-    // ============ COLOR BUTTONS ============
-    this.colors = {
-      Black: page.getByRole('button', { name: /Black/i }),
-      White: page.getByRole('button', { name: /White/i }),
-      Gray: page.getByRole('button', { name: /Gray/i }),
-      // Add more colors as needed
-    };
-
-    // ============ KEYS QUESTION BUTTONS ============
-    // "Do You Have 2 or More Keys or Keyless Remotes?"
-    this.keysQuestionOptions = {
-      yes: page.locator('[data-testid*="twoKeysQuestionButton"][data-testid$="-true"]').first(),
-      no: page.locator('[data-testid*="twoKeysQuestionButton"][data-testid$="-false"]').first(),
-    };
-    // ============ MODIFICATIONS QUESTION BUTTONS ============
-    // "Has Your Vehicle Had Any Modifications?"
-    this.modificationsQuestionOptions = {
-      yes: page.locator('[data-testid*="vehicleModificationsQuestionButton"][data-testid$="-true"]').first(),
-      no: page.locator('[data-testid*="vehicleModificationsQuestionButton"][data-testid$="-false"]').first(),
-    };
     // ============ NEXT BUTTON ============
     this.nextButton = page.getByRole('button', { name: /Next/i });
 
@@ -183,7 +157,7 @@ export class VehicleDetailsPage extends BasePage {
       equipmentSeeStandard: page.getByRole('link', { name: /See standard equipment/i }),
       equipmentCategoriesHeadings: page.locator('page.locator("div.vehicle-equipment__subheader")'),
       equipmentCategoriesCheckboxes: page.locator('')
-      
+
     };
 
     // ============ SEE STANDARD EQUIPMENT ============
@@ -263,29 +237,63 @@ export class VehicleDetailsPage extends BasePage {
    */
   async completeVehicleDetails(data: {
     color: string;
-    keysQuestion: boolean;              // true = Yes, false = No
-    modificationsQuestion: boolean;     // true = Yes, false = No
+    keysQuestion: string;
+    modificationsQuestion: string;
   }) {
+
     // Step 1: Select color if available
-    const colorKey = data.color as Color;
-    if (await this.isVisibleForFlow(this.colors[colorKey])) {
-      await this.click(this.colors[colorKey]);
+    const colorData = LocatorData.Color.options.find(c => c.name === data.color);
+    if (!colorData) {
+      throw new Error('Color "${data.color}" doesnt exist in Json data')
     }
 
-    // Step 2: Answer keys question (mandatory)
-    const keysButton = data.keysQuestion ? this.keysQuestionOptions.yes : this.keysQuestionOptions.no;
-    await this.click(keysButton);
+    const colorButton = this.getColorOption(colorData.name);
+    if (await this.isVisibleForFlow(colorButton)) {
+      await this.click(colorButton)
+    }
 
-    // Step 3: Answer modifications question (may be conditional)
-    const modsButton = data.modificationsQuestion ? this.modificationsQuestionOptions.yes : this.modificationsQuestionOptions.no;
+    // // Step 2: Answer keys question (mandatory)
+    const keysQuestionData = LocatorData.KeysQuestion.options.find(c => c.name === data.keysQuestion);
+    if (!keysQuestionData) {
+      throw new Error('Keys Question "${data.keysQuestion}" doesnt exist in Json data')
+    }
 
-    // Check if modifications question is visible before clicking
-    if (await this.isVisibleForFlow(modsButton)) {
-      await this.click(modsButton);
+    const keyQuestionAnswerButton = this.getKeysQuestionOption(keysQuestionData.name)
+    await this.click(keyQuestionAnswerButton);
+
+    // // Step 3: Answer modifications question (may be conditional)
+    const modificationQuestionData = LocatorData.ModificationQuestion.options.find(c => c.name === data.modificationsQuestion);
+    if (!modificationQuestionData) {
+      throw new Error('Modification Question "${data.modificationsQuestion}" doesnt exist in Json data')
+    }
+
+    const modificationQuestionAnswerButton = this.getModificationQuestionOption(modificationQuestionData.name)
+    if (await this.isVisibleForFlow(modificationQuestionAnswerButton)) {
+      await this.click(modificationQuestionAnswerButton)
     }
 
     // Step 4: Click Next
     await this.click(this.nextButton);
+  }
+
+  /**
+   * get locator depends on data json/ parameter
+   * @param colorName Color name: (For example: "Black", "White", "Red")
+   */
+  getColorOption(colorName: string): Locator {
+    return this.page.getByRole('button', { name: colorName });
+  }
+
+  getKeysQuestionOption(answer: string): Locator {
+    return this.page.locator('[data-testid*="twoKeysQuestionButton"]').filter({
+      has: this.page.getByRole('radio', { name: answer })
+    });
+  }
+
+  getModificationQuestionOption(answer: string): Locator {
+    return this.page.locator('[data-testid*="vehicleModificationsQuestionButton"]').filter({
+      has: this.page.getByRole('radio', { name: answer })
+    });
   }
 }
 

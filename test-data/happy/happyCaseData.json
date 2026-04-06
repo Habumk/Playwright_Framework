@@ -8,8 +8,8 @@
     },
     "vehicleDetailsData": {
       "color": "Black",
-      "keysQuestion": true,
-      "modificationsQuestion": false
+      "keysQuestion": "Yes",
+      "modificationsQuestion": "Yes"
     },
     "imageUploadData": {
       "vehicleImages": [
@@ -67,8 +67,8 @@
     },
     "vehicleDetailsData": {
       "color": "White",
-      "keysQuestion": true,
-      "modificationsQuestion": true
+      "keysQuestion": "Yes",
+      "modificationsQuestion": "No"
     },
     "imageUploadData": {
       "vehicleImages": [
