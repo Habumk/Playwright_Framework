@@ -79,10 +79,6 @@ type ExhaustModification =
   | 'exhaustOptions'  // Dynammic Locators
   | 'exhaustDoneButton';
 
-type Color = 'Black' | 'White' | 'Gray'; // Add more colors as needed
-type keysQuestionOption = 'yes' | 'no';
-type modificationsQuestionOption = 'yes' | 'no';
-
 /**
  * VehicleDetailsPage - Page Object for Step 3: Vehicle Details
  * Contains color selection and yes/no questions (keys, modifications)
