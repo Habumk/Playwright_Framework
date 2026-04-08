@@ -29,5 +29,94 @@
       { "name": "Yes" },
       { "name": "No" }
     ]
+  },
+  "VehicleInfo": {
+    "options": [
+      { "name": "Engine:" },
+      { "name": "Transmission:" },
+      { "name": "Drivetrain:" }
+    ]
+  },
+  "SeeStandardEquipmentCheckboxes": {
+    "locked": [
+      { "name": "4-Cyl, Turbo, 1.5 Liter" },
+      { "name": "Automatic, CVT" },
+      { "name": "FWD" }
+    ],
+    "unlocked": [
+      { "name": "Blind-Spot Information System" },
+      { "name": "Hill Start Assist" },
+      { "name": "Traction Control" },
+      { "name": "Vehicle Stability Assist" },
+      { "name": "ABS (4-Wheel)" },
+      { "name": "Keyless Entry" },
+      { "name": "Power Windows" },
+      { "name": "Power Door Locks" },
+      { "name": "Adaptive Cruise Control" },
+      { "name": "Power Steering" },
+      { "name": "Tilt & Telescoping Wheel" },
+      { "name": "AM/FM Stereo" },
+      { "name": "Premium Sound" },
+      { "name": "Bluetooth Wireless" },
+      { "name": "Backup Camera" },
+      { "name": "Multi-View Camera" },
+      { "name": "Dual Air Bags" },
+      { "name": "Side Air Bags" },
+      { "name": "F&R Head Curtain Air Bags" },
+      { "name": "Knee Air Bags" },
+      { "name": "Lane Departure Warning System" },
+      { "name": "Heated Seats" },
+      { "name": "Power Seat" },
+      { "name": "Power Moon Roof" },
+      { "name": "Daytime Running Lights" },
+      { "name": "LED Headlamps" }
+    ]
+  },
+  "Categories": {
+    "options": [
+      { "name": "Accessory Packages" },
+      { "name": "Comfort and Convenience" },
+      { "name": "Safety Features" },
+      { "name": "Entertainment" }
+    ]
+  },
+  "EquipmentCheckboxes": {
+    "options": [
+      { "name": "All Season Protection Pkg I" },
+      { "name": "All Season Protection Pkg II" },
+      { "name": "Protection Pkg" },
+      { "name": "Premium Plus Styling Pkg" },
+      { "name": "All Season Protection Pkg" },
+      { "name": "Keyless Entry" },
+      { "name": "Power Windows" },
+      { "name": "Power Door Locks" },
+      { "name": "Adaptive Cruise Control" },
+      { "name": "Power Steering" },
+      { "name": "Tilt & Telescoping Wheel" },
+      { "name": "AM/FM Stereo" },
+      { "name": "Premium Sound" },
+      { "name": "Bluetooth Wireless" },
+      { "name": "Backup Camera" },
+      { "name": "Multi-View Camera" },
+      { "name": "Dual Air Bags" },
+      { "name": "Side Air Bags" },
+      { "name": "F&R Head Curtain Air Bags" },
+      { "name": "Knee Air Bags" },
+      { "name": "Lane Departure Warning System" },
+      { "name": "Heated Seats" },
+      { "name": "Power Seat" },
+      { "name": "Power Moon Roof" },
+      { "name": "Daytime Running Lights" },
+      { "name": "LED Headlamps" }
+    ]
+  },
+  "ModificationSquareButtons": {
+    "options": [
+      { "name": "Stereo" },
+      { "name": "Wheels & Tires" },
+      { "name": "Suspension" },
+      { "name": "Performance Modifications" },
+      { "name": "Exhaust" }
+    ]
   }
 }

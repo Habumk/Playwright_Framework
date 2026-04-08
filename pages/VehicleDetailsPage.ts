@@ -9,15 +9,14 @@ type HeroSection =
   | 'heroHeading'
   | 'heroSubheading'
   | 'heroVehicleInfo'
-  | 'heroVehicleEngineInfo'
-  | 'heroVehicleTrasmissionInfo';
+  | 'heroVehicleDetailsInfo' // Dynammic Locators
 
 // Under the Hood Section
 type UnderTheHoodSection =
   | 'underTheHoodHeading'
-  | 'underTheHoodDrivetrain'
-  | 'underTheHoodDrivetrainFwd'
-  | 'underTheHoodDrivetrainAwd'
+  | 'underTheHoodCategoryHeading'
+  | 'underTheHoodCategoryInfo'
+  | 'underTheHoodCheckboxes'
 
 // Equipment Section
 type EquipmentSection =
@@ -47,6 +46,7 @@ type ModificationSection =
   | 'modificationHasModsExample'
   | 'modificationHasModsAnswerOptions'  // Dynammic Locators
   | 'modificationTheseModsQuestion'
+  | 'modificationTheseModsQuestionExplainText'
   | 'modificationTheseModsAnswerOptions';  // Dynammic Locators
 
 type StereoModification =
@@ -133,35 +133,35 @@ export class VehicleDetailsPage extends BasePage {
     this.heroSectionLocators = {
       heroHeaderPage: page.getByTestId('vehicle-details'),
       heroHeading: page.getByRole('heading', { name: 'We Found Your Vehicle!' }),
-      heroSubheading: page.getByText(/Please help us by answering a few more questions about your car./i),
-      heroVehicleInfo: page.getByText(/2025 Acura ADX Sport Utility 4D/i),
-      heroVehicleEngineInfo: page.locator('//div[@role="listitem"][.//span[text()="Engine:"]]'),
-      heroVehicleTrasmissionInfo: page.locator('//div[@role="listitem"][.//span[text()="Transmission:"]]')
+      heroSubheading: page.getByText(/Please help us by answering a few more questions/i),
+      heroVehicleInfo: page.locator('div[class="md:text-2xl font-bold mb-3 text-ico-heading"]'),
+      heroVehicleDetailsInfo: page.getByRole('list')
+        .filter({ has: page.locator('div[class="flex flex-wrap justify-center items-start gap-4 mt-5"]') }),
     };
 
     // ============ UNDER THE HOOD ============
     this.underTheHoodLocators = {
       underTheHoodHeading: page.getByRole('heading', { name: /What's Under the Hood\?/i }),
-      underTheHoodDrivetrain: page.getByText(/^Drivetrain$/),
-      underTheHoodDrivetrainFwd: page.locator('#12658632'),
-      underTheHoodDrivetrainAwd: page.locator('#12658633'),
+      underTheHoodCategoryHeading: page.locator('TODO'),
+      underTheHoodCategoryInfo: page.locator('TODO'),
+      underTheHoodCheckboxes: page.locator('TODO'),
     };
 
     // ============ EQUIPMENT ============
     this.equipmentLocators = {
       equipmentHeading: page.getByText(/^What Equipment Is on Your Vehicle\?$/),
       equipmentSeeStandard: page.getByRole('link', { name: /See standard equipment/i }),
-      equipmentCategoriesHeadings: page.locator('page.locator("div.vehicle-equipment__subheader")'),
-      equipmentCategoriesCheckboxes: page.locator('')
+      equipmentCategoriesHeadings: page.locator('TODO'),
+      equipmentCategoriesCheckboxes: page.locator('TODO')
 
     };
 
     // ============ SEE STANDARD EQUIPMENT ============
     this.seeStandardEquipmentLocators = {
-      seeStandardEquipemntHeading: page.getByRole('heading', { name: /Standard Equipment/i }),
-      seeStandardEquipemntSubheading: page.locator('[data-testid="seeStandardEquipemntSubheading"]'),
-      seeStandardEquipemntDisableCheckboxes: page.locator('[data-testid="seeStandardEquipemntDisableCheckboxes"]'), // Dynamic
-      seeStandardEquipemntEnableCheckboxes: page.locator('[data-testid="seeStandardEquipemntEnableCheckboxes"]'), // Dynamic
+      seeStandardEquipemntHeading: page.getByTestId('-modal-header').locator('div[class="ico-components-heading mb-3"]'),
+      seeStandardEquipemntSubheading: page.getByTestId('-modal-header').locator('div[class="mb-3 text-sm"]'),
+      seeStandardEquipemntDisableCheckboxes: page.locator('TODO'), // Dynamic
+      seeStandardEquipemntEnableCheckboxes: page.locator('TODO'), // Dynamic
       seeStandardEquipemntDoneButton: page.getByRole('button', { name: /Done/i }),
     };
 
@@ -177,10 +177,11 @@ export class VehicleDetailsPage extends BasePage {
       modificationKeysQuestion: page.getByRole('heading', { name: /Do You Have 2 or More Keys/i }),
       modificationKeysAnswerOptions: page.locator('[data-testid*="twoKeysQuestionButton"]'), // Dynamic
       modificationHasModsQuestion: page.getByRole('heading', { name: /Has Your Vehicle Had Any Modifications/i }),
-      modificationHasModsExample: page.locator('[data-testid="modificationHasModsExample"]'),
+      modificationHasModsExample: page.getByText('(Example: custom wheels/tires, suspension kit'),
       modificationHasModsAnswerOptions: page.locator('[data-testid*="vehicleModificationsQuestionButton"]'), // Dynamic
-      modificationTheseModsQuestion: page.getByRole('heading', { name: /Which Modifications/i }),
-      modificationTheseModsAnswerOptions: page.locator('[data-testid="modificationTheseModsAnswerOptions"]'), // Dynamic
+      modificationTheseModsQuestion: page.getByText(/Do You Have Any of These Modifications?/i),
+      modificationTheseModsQuestionExplainText: page.getByText(/Modifications means anything that was added after/i),
+      modificationTheseModsAnswerOptions: page.locator('[data-testid*="modificationQuestionGroup"]'), // Dynamic
     };
 
     // ============ STEREO ============
@@ -276,19 +277,62 @@ export class VehicleDetailsPage extends BasePage {
    * get locator depends on data json/ parameter
    * @param colorName Color name: (For example: "Black", "White", "Red")
    */
-  getColorOption(colorName: string): Locator {
+  private getColorOption(colorName: string): Locator {
     return this.page.getByRole('button', { name: colorName });
   }
 
-  getKeysQuestionOption(answer: string): Locator {
+  private getKeysQuestionOption(answer: string): Locator {
     return this.page.locator('[data-testid*="twoKeysQuestionButton"]').filter({
       has: this.page.getByRole('radio', { name: answer })
     });
   }
 
-  getModificationQuestionOption(answer: string): Locator {
+  private getModificationQuestionOption(answer: string): Locator {
     return this.page.locator('[data-testid*="vehicleModificationsQuestionButton"]').filter({
       has: this.page.getByRole('radio', { name: answer })
+    });
+  }
+
+  private getVehicleInfoOption(label: string): Locator {
+    return this.page.getByRole('listitem').filter({
+      has: this.page.getByText(label, { exact: true })
+    });
+  }
+
+  private getSeeStandardEquipmentUnlockedCheckbox(name: string): Locator {
+    const baseLocator = this.page.locator('[data-testid="-modal-main"] .input-checkbox-toggle');
+    return baseLocator.filter({
+      has: this.page.locator('[data-testid="title-text"]', { hasText: name }),
+      hasNot: this.page.locator('icon-lock')
+    });
+  }
+
+  private getSeeStandardEquipmentLockCheckbox(name: string): Locator {
+    const baseLocator = this.page.locator('[data-testid="-modal-main"] .input-checkbox-toggle');
+    return baseLocator
+      .filter({
+        has: this.page.locator('[data-testid="title-text"]', { hasText: name })
+      })
+      .filter({
+        has: this.page.locator('icon-lock')
+      })
+  }
+
+  private getEquipmentCategoryHeading(name: string): Locator {
+    return this.page.locator('div.vehicle-equipment__subheader').filter({
+      has: this.page.getByText(name, { exact: true })
+    });
+  }
+
+  private getEquipmentCheckbox(optionName: string): Locator {
+    return this.page.locator('.input-checkbox-toggle').filter({
+      has: this.page.locator('[data-testid="title-text"]', { hasText: optionName })
+    });
+  }
+
+  private getModificationSquareButton(optionName: string): Locator {
+    return this.page.locator('input-square-button').filter({
+      has: this.page.locator('.input-square-button-label', { hasText: optionName })
     });
   }
 }
