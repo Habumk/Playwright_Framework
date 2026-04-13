@@ -60,7 +60,7 @@ export default defineConfig({
 
     video: 'retain-on-failure',
 
-    trace: 'retain-on-failure',
+    trace: 'on',
   },
 
   /* Configure projects for major browsers */

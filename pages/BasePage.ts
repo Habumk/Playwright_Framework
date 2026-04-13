@@ -37,7 +37,6 @@ export class BasePage {
 
     async waitForPageLoadComplete() {
         await this.page.waitForLoadState('domcontentloaded');
-        await this.page.waitForLoadState('networkidle');
     }
 
     async isVisibleForFlow(locator: Locator, timeout: number = 3000): Promise<boolean> {
@@ -64,14 +63,14 @@ export class BasePage {
 
     // ============ ELEMENT INTERACTIONS ============
     async click(locator: Locator) {
-        logger.info(`Click element`);
+        logger.info(`Click element: ${locator}`);
         await this.waitForVisible(locator);
         await this.waitForEnabled(locator);
         await locator.click();
     }
 
     async check(locator: Locator) {
-        logger.info(`Check element`);
+        logger.info(`Check element ${locator}`);
         await this.waitForVisible(locator);
         await this.waitForEnabled(locator);
         await locator.check({ force: true });
@@ -91,7 +90,7 @@ export class BasePage {
     }
 
     async hover(locator: Locator) {
-        logger.info(`Hover element`);
+        logger.info(`Hover element ${locator}`);
         await this.waitForVisible(locator);
         await locator.hover();
     }
@@ -119,7 +118,7 @@ export class BasePage {
 
     // ============ SPECIAL ============
     async clickWhenReady(locator: Locator) {
-        logger.info(`Click when ready`);
+        logger.info(`Click when ready ${locator}`);
         await this.waitForAttached(locator);
         await locator.click();
     }
